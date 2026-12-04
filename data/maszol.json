@@ -1,5 +1,239 @@
 [
   {
+    "title": "[Maszol] Öt jármű ütközött az aradi körgyűrűn – Az egyik autó kigyulladt",
+    "link": "https://maszol.ro/belfold/Ot-jarmu-utkozott-az-aradi-korgyurun-Az-egyik-auto-kigyulladt",
+    "description": "Öt jármű ütközött az aradi körgyűrűn – Az egyik autó kigyulladt",
+    "image": "https://maszol.ro/resized/2026_December/04/cikk_baleset_illusztracio_roman_rendorseg.jpg",
+    "published": "2026-12-04T09:30:46.949959+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Két medve sétált be egy maroshévízi udvarra – Kovászna megyében az úton szaladt (VIDEÓK)",
+    "link": "https://maszol.ro/belfold/Ket-medve-setalt-be-egy-maroshevizi-udvarra-Kovaszna-megyeben-az-uton-szaladt-VIDEOK",
+    "description": "Két medve sétált be egy maroshévízi udvarra – Kovászna megyében az úton szaladt (VIDEÓK)",
+    "image": "https://maszol.ro/resized/2026_December/04/cikk_medve_hoban_Pexels.jpg",
+    "published": "2026-12-04T09:30:46.949908+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kolozsvári káposzta",
+    "link": "https://maszol.ro/videok/Erdely-izei-kolozsvari-kaposzta",
+    "description": "Kolozsvári káposzta",
+    "image": "https://maszol.ro/resized/video/Erdely_Izei_7/video_P3030218_683.jpg",
+    "published": "2026-12-04T09:30:46.949850+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Erdely ízei: parasztcsorba marhahússal",
+    "link": "https://maszol.ro/videok/Erdely-izei-parasztcsorba-marhahussal",
+    "description": "Erdely ízei: parasztcsorba marhahússal",
+    "image": "https://maszol.ro/resized/2022Április/22/video_leves_m_01.jpg",
+    "published": "2026-12-04T09:30:46.949801+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Konfitált libacomb lilakáposztával és ropogós krumplival",
+    "link": "https://maszol.ro/videok/Erdely-izei-konfitalt-libacomb-lilakaposztaval-es-ropogos-krumplival",
+    "description": "Erdély ízei a Nobilacasa ajánlásával",
+    "image": "https://maszol.ro/resized/2022November/11/video_libacomb_maszol_02.jpg",
+    "published": "2026-12-04T09:30:46.949746+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kevesebb munka, több kikapcsolódás – Érdekes adatokat mutat a felmérés",
+    "link": "https://maszol.ro/eletmod/Kevesebb-munka-tobb-kikapcsolodas-Erdekes-adatokat-mutat-a-felmeres",
+    "description": "Kevesebb munka, több kikapcsolódás – Érdekes adatokat mutat a felmérés",
+    "image": "https://maszol.ro/resized/2026_December/03/cikk_pexels-rdne-6540118.jpg",
+    "published": "2026-12-04T09:30:46.949488+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Mi kelti fel az adóhatóság figyelmét?  – Nagyobb átláthatóság segítene elkerülni a „fekete pontokat”",
+    "link": "https://maszol.ro/gazdasag/Mi-kelti-fel-az-adohatosag-figyelmet-Nagyobb-atlathatosag-segitene-elkerulni-a-fekete-pontokat",
+    "description": "Mi kelti fel az adóhatóság figyelmét?  – Nagyobb átláthatóság segítene elkerülni a „fekete pontokat”",
+    "image": "https://maszol.ro/resized/2026_november_/26/cikksmall_adok_Pexels1.jpg",
+    "published": "2026-12-04T09:30:46.949192+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Mikor szabad megelőzni a rendőrautót? Akár 60 napra is ugorhat a jogosítvány",
+    "link": "https://maszol.ro/belfold/Mikor-szabad-megelozni-a-rendorautot-Akar-60-napra-is-ugorhat-a-jogositvany",
+    "description": "Mikor szabad megelőzni a rendőrautót? Akár 60 napra is ugorhat a jogosítvány",
+    "image": "https://maszol.ro/resized/2026_november_/28/cikksmall_rendorauto_ellenorzes_Foto_rendorseg_(3)_(1).jpg",
+    "published": "2026-12-04T09:30:46.949142+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Románia a görögöktől tanulva javítaná az adóbeszedés hatékonyságát",
+    "link": "https://maszol.ro/gazdasag/Romania-a-gorogoktol-tanulva-javitana-az-adobeszedes-hatekonysagat",
+    "description": "Románia a görögöktől tanulva javítaná az adóbeszedés hatékonyságát",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_gorog_talalkozo_luca_niculescu_fb.jpg",
+    "published": "2026-12-04T09:30:46.949044+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Csökkentenék a villamos energia áfáját – Ennyivel mérséklődhet az adókulcs",
+    "link": "https://maszol.ro/gazdasag/Csokkentenek-a-villamos-energia-afajat-Ennyivel-merseklodhet-az-adokulcs",
+    "description": "Csökkentenék a villamos energia áfáját – Ennyivel mérséklődhet az adókulcs",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_villany_ora_AdobeStock.jpg",
+    "published": "2026-12-04T09:30:46.949002+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kezdődik a juhok és kecskék himlő elleni oltása Hargita megyében",
+    "link": "https://maszol.ro/gazdasag/Kezdodik-a-juhok-es-kecskek-himlo-elleni-oltasa-Hargita-megyeben",
+    "description": "Kezdődik a juhok és kecskék himlő elleni oltása Hargita megyében",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_juhok_LT_.jpg",
+    "published": "2026-12-04T09:30:46.948958+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Infotrafic: Ónos eső, köd és havazás nehezíti a közlekedést péntek reggel",
+    "link": "https://maszol.ro/belfold/Infotrafic-Onos-eso-kod-es-havazas-neheziti-a-kozlekedest-pentek-reggel",
+    "description": "Infotrafic: Ónos eső, köd és havazás nehezíti a közlekedést péntek reggel",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_Kod_-_osz_-_latasi_viszonyok-2.jpg",
+    "published": "2026-12-04T09:30:46.948913+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kiszivárgott levél: a lengyel vezérkari főnök szerint védtelen a NATO légtere az orosz rakétákkal szemben",
+    "link": "https://maszol.ro/kulfold/Kiszivargott-level-a-lengyel-vezerkari-fonok-szerint-vedtelen-a-NATO-legtere-az-orosz-raketakkal-szemben",
+    "description": "Kiszivárgott levél: a lengyel vezérkari főnök szerint védtelen a NATO légtere az orosz rakétákkal szemben",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_nato.jpg",
+    "published": "2026-12-04T09:30:46.948860+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Sofron István a Brassói Corona csapatában folytatja pályafutását",
+    "link": "https://maszol.ro/sport/Sofron-Istvan-a-Brassoi-Corona-csapataban-folytatja-palyafutasat",
+    "description": "Sofron István a Brassói Corona csapatában folytatja pályafutását",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_223c6e80d4d44e52bea1e217f535b9c6.jpg",
+    "published": "2026-12-04T09:30:46.948813+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Felborult a két beteget szállító mentőautó",
+    "link": "https://maszol.ro/belfold/Felborult-a-ket-beteget-szallito-mentoauto",
+    "description": "Felborult a két beteget szállító mentőautó",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_mento_baleset_isu_tulcea.jpg",
+    "published": "2026-12-04T09:30:46.948761+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Az AI veszi át az uralmat a közlekedési lámpák felett az egyik romániai városban",
+    "link": "https://maszol.ro/belfold/Az-AI-veszi-at-az-uralmat-a-kozlekedesi-lampak-felett-az-egyik-romaniai-varosban",
+    "description": "Az AI veszi át az uralmat a közlekedési lámpák felett az egyik romániai városban",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_pexels-csmned-6481039.jpg",
+    "published": "2026-12-04T09:30:46.948707+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Októberben is folytatódott a kiskereskedelmi forgalom mélyrepülése",
+    "link": "https://maszol.ro/gazdasag/Oktoberben-is-folytatodott-a-kiskereskedelmi-forgalom-melyrepulese",
+    "description": "Októberben is folytatódott a kiskereskedelmi forgalom mélyrepülése",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_vasarlas_pexels.jpg",
+    "published": "2026-12-04T09:30:46.948664+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kik nem fizetnek helyi adót 2027-ben?",
+    "link": "https://maszol.ro/belfold/Kik-nem-fizetnek-helyi-adot-2027-ben",
+    "description": "Kik nem fizetnek helyi adót 2027-ben?",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_adok_Pixabay.jpg",
+    "published": "2026-12-04T09:30:46.948621+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Diszkriminációra panaszkodnak a hazai kiskereskedők",
+    "link": "https://maszol.ro/gazdasag/Diszkriminaciora-panaszkodnak-a-hazai-kiskereskedok",
+    "description": "Diszkriminációra panaszkodnak a hazai kiskereskedők",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_szupermarket_uzlet_vasarlas_ager-xinhua.jpg",
+    "published": "2026-12-04T09:30:46.948517+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Nő a kibertámadások száma, főleg a kormányzati szektorban",
+    "link": "https://maszol.ro/gazdasag/No-a-kibertamadasok-szama-foleg-a-kormanyzati-szektorban",
+    "description": "Nő a kibertámadások száma, főleg a kormányzati szektorban",
+    "image": "https://maszol.ro/resized/2026_December/04/cikksmall_Hacker_pexels.jpg",
+    "published": "2026-12-04T09:30:46.948351+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Az AUR örülhet a madridi fejleményeknek, kivár a PSD és a PNL",
+    "link": "https://maszol.ro/belfold/Az-AUR-orulhet-a-madridi-fejlemenyeknek-kivar-a-PSD-es-a-PNL",
+    "description": "Az AUR örülhet a madridi fejleményeknek, kivár a PSD és a PNL",
+    "image": "https://maszol.ro/uploads/2026_December/03/simion_fboldala.jpg",
+    "published": "2026-12-04T09:30:46.948231+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kézilabda-Eb: Vereséggel kezdtek a magyar lányok Nagyváradon",
+    "link": "https://maszol.ro/sport/Kezilabda-Eb-Vereseggel-kezdtek-a-magyar-lanyok-Nagyvaradon",
+    "description": "A legutóbbi kontinensviadalon bronzérmes magyar válogatott 33-28-ra kikapott a montenegrói csapattól.",
+    "image": "https://maszol.ro/resized/2026_December/03/cikk_D__YT20261203031.jpg",
+    "published": "2026-12-04T09:30:46.438660+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] December 21-ig a megszokottnál hidegebb lesz – Mire számítsunk karácsonykor és újévkor?",
+    "link": "https://maszol.ro/belfold/December-21-ig-a-megszokottnal-hidegebb-lesz-Mire-szamitsunk-karacsonykor-es-ujevkor",
+    "description": "December 21-ig a megszokottnál hidegebb lesz – Mire számítsunk karácsonykor és újévkor?",
+    "image": "https://maszol.ro/resized/2026_December/04/cikk_hideg_tel_pexels.jpg",
+    "published": "2026-12-04T09:30:46.438608+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Politikai források: három forgatókönyv létezik a nyugdíjakra, az egyik a további befagyasztás",
+    "link": "https://maszol.ro/belfold/Politikai-forrasok-Harom-forgatokonyv-letezik-a-nyugdijakra-Az-egyik-a-tovabbi-befagyasztas",
+    "description": "Politikai források: három forgatókönyv létezik a nyugdíjakra, az egyik a további befagyasztás",
+    "image": "https://maszol.ro/resized/2026_December/04/cikk_nyugdijas_no__Pexels.jpg",
+    "published": "2026-12-04T09:30:46.438544+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Elmarad az újabb észak-erdélyi sztrádaszakasz decemberi átadása",
+    "link": "https://maszol.ro/gazdasag/Elmarad-az-ujabb-eszak-erdelyi-sztradaszakasz-decemberi-atadasa",
+    "description": "Elmarad az újabb észak-erdélyi sztrádaszakasz decemberi átadása",
+    "image": "https://maszol.ro/uploads/2026_December/04/sztrada_Facebook_Pro_Infrastructura.jpg",
+    "published": "2026-12-04T09:30:46.438392+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] A demokrácia őshazájában is bevezethetik a többségi szavazást",
+    "link": "https://maszol.ro/kulfold/A-demokracia-oshazajaban-is-bevezethetik-a-tobbsegi-szavazast",
+    "description": "A demokraták földrengésszerű kongresszusi győzelme megnyitotta az utat az elnök közvetlen megválasztása, vagyis az elektori kollégium felszámolása előtt.",
+    "image": "https://maszol.ro/resized/2026_December/02/cikk_20221108_usa_hillsboro_amerika_felidos_valasztasok_szavazok_ager-epa_(1).jpg",
+    "published": "2026-12-04T09:30:45.910751+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
     "title": "[Maszol] Közoktatás: reformok után stabilitás",
     "link": "https://maszol.ro/belfold/Kozoktatas-reformok-utan-stabilitas",
     "description": "Közoktatás: reformok után stabilitás",
@@ -1094,60 +1328,6 @@
     "description": "Talán advent legfontosabb kérdése nem az, hogy mindennel elkészülünk-e karácsonyig, hanem az, hogy észrevesszük-e egymást, mielőtt megérkezik az ünnep.",
     "image": "https://maszol.ro/resized/2026_november_/26/cikk_advent_elso_vasarnapja.png",
     "published": "2026-11-29T15:11:00.842496+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Kovászna megye: baleset történt Oltszemnél, két felnőtt és két gyermek kórházba került",
-    "link": "https://maszol.ro/belfold/Kovaszna-megye-baleset-tortent-Oltszemnel-ket-felnott-es-ket-gyermek-korhazba-kerult",
-    "description": "Kovászna megye: baleset történt Oltszemnél, két felnőtt és két gyermek kórházba került",
-    "image": "https://maszol.ro/resized/2026_november_/28/cikk_mentoauto-mento-beteg-Unsplash_(3)_(1)_(1).jpg",
-    "published": "2026-11-29T05:54:26.410238+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Nem sok helyi lelkesedik: digitális karácsonyfát állítottak Nagybányán",
-    "link": "https://maszol.ro/belfold/Nem-sok-helyi-lelkesedik-digitalis-karacsonyfat-allitottak-Nagybanyan",
-    "description": "Nem sok helyi lelkesedik: digitális karácsonyfát állítottak Nagybányán",
-    "image": "https://maszol.ro/resized/2026_november_/28/cikk_nagynabya-karacsonyf.png",
-    "published": "2026-11-29T05:54:26.410207+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Az „Egyesülés vonatával” mennek Gyulafehérvárra az AUR-osok december 1-jén",
-    "link": "https://maszol.ro/belfold/Az-Egyesules-vonataval-mennek-Gyulafehervarra-az-AUR-osok-december-1-jen",
-    "description": "Az „Egyesülés vonatával” mennek Gyulafehérvárra az AUR-osok december 1-jén",
-    "image": "https://maszol.ro/resized/2026_november_/28/cikksmall_dec_1_gyulafehervar_AUR.jpg",
-    "published": "2026-11-29T05:54:26.409793+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Késsel támadt 28 éves élettársára egy férfi",
-    "link": "https://maszol.ro/belfold/Kessel-tamadt-28-eves-elettarsara-egy-ferfi",
-    "description": "Késsel támadt 28 éves élettársára egy férfi",
-    "image": "https://maszol.ro/resized/2026_november_/28/cikksmall_bicska_kes_keseles_unsplash.jpg",
-    "published": "2026-11-29T05:54:26.409763+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Tiltakoznak a kereskedők: karácsony előtt akadozhat a sertéshús-ellátás",
-    "link": "https://maszol.ro/gazdasag/Tiltakoznak-a-kereskedok-karacsony-elott-akadozhat-a-serteshus-ellatas",
-    "description": "Tiltakoznak a kereskedők: karácsony előtt akadozhat a sertéshús-ellátás",
-    "image": "https://maszol.ro/resized/2026_november_/28/cikksmall_pexels-anthony-rahayel-125801377-19688911_(1).jpg",
-    "published": "2026-11-29T05:54:26.409648+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Télen sem kell lemondanunk a szabadtéri sportolásról – Szakembert kérdeztünk",
-    "link": "https://maszol.ro/eletmod/Telen-sem-kell-lemondanunk-a-szabadteri-sportolasrol-szakembert-kerdeztunk",
-    "description": "A rendszeres mozgás nemcsak az állóképesség és az erőnlét megőrzésében játszik fontos szerepet, hanem a mentális közérzetünkre is pozitívan hat.",
-    "image": "https://maszol.ro/resized/2026_november_/27/cikk_6631acd8-2bd6-45c6-9c0e-1219b01a2d28.jpg",
-    "published": "2026-11-29T05:54:26.409535+00:00",
     "author": "Maszol",
     "category": "Maszol"
   }
