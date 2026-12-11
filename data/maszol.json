@@ -1,5 +1,293 @@
 [
   {
+    "title": "[Maszol] Digitális platformon ellenőrzik a kórházakat",
+    "link": "https://maszol.ro/belfold/Digitalis-platformon-ellenorzik-a-korhazakat",
+    "description": "Digitális platformon ellenőrzik a kórházakat",
+    "image": "https://maszol.ro/resized/2026_December/11/cikk_korhaz_agyak_betegellatas_pexels.jpg",
+    "published": "2026-12-11T22:56:27.623024+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] A hősök soha nem halnak meg – A forradalomra emlékezik Temesvár",
+    "link": "https://maszol.ro/belfold/A-hosok-soha-nem-halnak-meg-A-forradalomra-emlekezik-Temesvar",
+    "description": "A hősök soha nem halnak meg – A forradalomra emlékezik Temesvár",
+    "image": "https://maszol.ro/resized/2026_December/11/cikk_12-16_Targ_Craciun_Drukeria_-_FG-4.jpg",
+    "published": "2026-12-11T22:56:27.622953+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Politico: Ursula von der Leyen nem pályázik harmadik elnöki mandátumra",
+    "link": "https://maszol.ro/kulfold/Politico-Ursula-von-der-Leyen-nem-palyazik-harmadik-elnoki-mandatumra",
+    "description": "Politico: Ursula von der Leyen nem pályázik harmadik elnöki mandátumra",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_ursula_voderleyen_agerpres_(1).jpg",
+    "published": "2026-12-11T22:56:27.622733+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Figyelem! Köd nehezíti a közlekedést, jegesek az utak több megyében",
+    "link": "https://maszol.ro/belfold/Figyelem-Kod-neheziti-a-kozlekedest-jegesek-az-utak-tobb-megyeben",
+    "description": "Figyelem! Köd nehezíti a közlekedést, jegesek az utak több megyében",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_Screenshot_2025-11-11_083001_(2).png",
+    "published": "2026-12-11T22:56:27.622660+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] A magyarság megmaradásáért folytatott küzdelmeket mutatja be a Tipróláncok című kötet",
+    "link": "https://maszol.ro/kultura/A-magyarsag-megmaradasaert-folytatott-kuzdelmeket-mutatja-be-a-Tiprolancok-cimu-kotet",
+    "description": "A magyarság megmaradásáért folytatott küzdelmeket mutatja be a Tipróláncok című kötet",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_Tiprolancok_2026_12_10_29.jpg",
+    "published": "2026-12-11T22:56:27.622592+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Számos jótékonysági akcióhoz csatlakozhatunk karácsony előtt Hargita megyében",
+    "link": "https://maszol.ro/belfold/Szamos-jotekonysagi-akciohoz-csatlakozhatunk-karacsony-elott-Hargita-megyeben",
+    "description": "Számos jótékonysági akcióhoz csatlakozhatunk karácsony előtt Hargita megyében",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_462565667_1319077559459314_3658446862614471013_n.jpg",
+    "published": "2026-12-11T22:56:27.622525+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Sokat drágult az elmúlt években a jogosítvány megszerzése – Mennyibe kerül most?",
+    "link": "https://maszol.ro/belfold/Sokat-dragult-az-elmult-evekben-a-jogositvany-megszerzese-Mennyibe-kerul-most",
+    "description": "Sokat drágult az elmúlt években a jogosítvány megszerzése – Mennyibe kerül most?",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_soforvizsga_Adobe_Stock.jpg",
+    "published": "2026-12-11T22:56:27.622460+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Cristian Bușoi lett Románia új energiaügyi minisztere",
+    "link": "https://maszol.ro/belfold/Cristian-Busoi-lett-Romania-uj-energiaugyi-minisztere",
+    "description": "Cristian Bușoi lett Románia új energiaügyi minisztere",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_Cristian_Busoi_Facebook.jpg",
+    "published": "2026-12-11T22:56:27.622388+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Ónos eső, havazás és viharos szél várható az egész országban vasárnap estig",
+    "link": "https://maszol.ro/belfold/Onos-eso-havazas-es-viharos-szel-varhato-az-egesz-orszagban-vasarnap-estig",
+    "description": "Ónos eső, havazás és viharos szél várható az egész országban vasárnap estig",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_havazas_tel_hovihar_pixabay.jpg",
+    "published": "2026-12-11T22:56:27.622322+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Már hizlalják a jeget a marosvásárhelyi jégcsarnokban – Januárra tervezik az átadását (VIDEÓ)",
+    "link": "https://maszol.ro/belfold/Mar-hizlaljak-a-jeget-a-marosvasarhelyi-jegcsarnokban-Januarra-tervezik-az-atadasat",
+    "description": "Már hizlalják a jeget a marosvásárhelyi jégcsarnokban – Januárra tervezik az átadását (VIDEÓ)",
+    "image": "https://maszol.ro/resized/2026_December/11/jegcsarnok/cikksmall_WhatsApp_Image_2026-12-11_at_11-03-49_(24).jpg",
+    "published": "2026-12-11T22:56:27.622254+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Hét hónappal a határidő előtt zárták le a csíkszeredai kórház onkológiai fejlesztését",
+    "link": "https://maszol.ro/belfold/Het-honappal-a-hatarido-elott-zartak-le-a-csikszeredai-korhaz-onkologiai-fejleszteset",
+    "description": "Hét hónappal a határidő előtt zárták le a csíkszeredai kórház onkológiai fejlesztését",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_764711616_1052690173812806_3363601034007658753_n.jpg",
+    "published": "2026-12-11T22:56:27.622178+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kolozsvári metró: kiszállt a projektből az egyik kivitelező",
+    "link": "https://maszol.ro/gazdasag/Kolozsvari-metro-kiszallt-a-projektbol-az-egyik-kivitelezo",
+    "description": "Kolozsvári metró: kiszállt a projektből az egyik kivitelező",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_metro2.jpg",
+    "published": "2026-12-11T22:56:27.622108+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Összehívják a Maros Megyei Tanács decemberi soros ülését (X)",
+    "link": "https://maszol.ro/belfold/Osszehivjak-a-Maros-Megyei-Tanacs-decemberi-soros-uleset-X",
+    "description": "Összehívják a Maros Megyei Tanács decemberi soros ülését (X)",
+    "image": "https://maszol.ro/resized/2026_December/11/cikk_BSS_8935_(1).jpg",
+    "published": "2026-12-11T22:56:27.622034+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kollektív védelem rükvercben – Az európai biztonság három időmérője",
+    "link": "https://maszol.ro/videok/Kollektiv-vedelem-rukvercben-Az-europai-biztonsag-harom-idomeroje",
+    "description": "Kollektív védelem rükvercben – Az európai biztonság három időmérője",
+    "image": "https://maszol.ro/resized/2026_December/11/videosmall_sdss_(2).png",
+    "published": "2026-12-11T22:56:27.621693+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Lélekpercek Vajas Alberttel",
+    "link": "https://maszol.ro/videok/Lelekpercek-Vajas-Alberttel",
+    "description": "Lélekpercek Vajas Alberttel",
+    "image": "https://maszol.ro/resized/2026_December/11/video_lelekpercek_zold.jpg",
+    "published": "2026-12-11T22:56:27.621619+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Rendőrök és csendőrök ellenőrizték a csíkszeredai iskolákat",
+    "link": "https://maszol.ro/belfold/Rendorok-es-csendorok-ellenoriztek-a-csikszeredai-iskolakat",
+    "description": "Rendőrök és csendőrök ellenőrizték a csíkszeredai iskolákat",
+    "image": "https://maszol.ro/resized/2026_December/10/cikksmall_WhatsApp_Image_2026-12-10_at_10-21-344.jpg",
+    "published": "2026-12-11T22:56:27.621554+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Ingyenes hétvégével nyitja a szezont a hargitafürdői síközpont",
+    "link": "https://maszol.ro/eletmod/Ingyenes-hetvegevel-nyitja-a-szezont-a-hargitafurdoi-sikozpont",
+    "description": "Ingyenes hétvégével nyitja a szezont a hargitafürdői síközpont",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_905160300_1881592096265863_7060416552162092383_n.jpg",
+    "published": "2026-12-11T22:56:27.621411+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Még évekig növekedhet Románia államadóssága, nem elegendők az eddigi megszorítások",
+    "link": "https://maszol.ro/belfold/Meg-evekig-novekedhet-Romania-allamadossaga-nem-elegendok-az-eddigi-megszoritasok",
+    "description": "Még évekig növekedhet Románia államadóssága, nem elegendők az eddigi megszorítások",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_koltsegvetes_RMDSZ.jpg",
+    "published": "2026-12-11T22:56:27.621347+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Bojkottal vágnak vissza a bankok a rekordértékű bírságért",
+    "link": "https://maszol.ro/gazdasag/Bojkottal-vagnak-vissza-a-bankok-a-rekorderteku-birsagert",
+    "description": "Bojkottal vágnak vissza a bankok a rekordértékű bírságért",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_bank_Pixabay.jpg",
+    "published": "2026-12-11T22:56:27.621280+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Bíróságon bukott el a friss sertéshús forgalmazását szigorító rendelet",
+    "link": "https://maszol.ro/gazdasag/Birosagon-bukott-el-a-friss-serteshus-forgalmazasat-szigorito-rendelet",
+    "description": "Bíróságon bukott el a friss sertéshús forgalmazását szigorító rendelet",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_hentes_nyers_hus_unsplash.jpg",
+    "published": "2026-12-11T22:56:27.621217+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] FRISSÍTVE – A Velencei Bizottság felszólítja Romániát a Dominic Fritz mandátumvesztéséhez vezető törvény felülvizsgálatára",
+    "link": "https://maszol.ro/kulfold/A-Velencei-Bizottsag-felszolitja-Romaniat-a-Dominic-Fritz-mandatumvesztesehez-vezeto-torveny-felulvizsgalatara",
+    "description": "FRISSÍTVE – A Velencei Bizottság felszólítja Romániát a Dominic Fritz mandátumvesztéséhez vezető törvény felülvizsgálatára",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_dominic_fritz_2505_fb__(1).jpg",
+    "published": "2026-12-11T22:56:27.621155+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] FRISSÍTVE – Súlyos baleset: egy ember meghalt, 11 éves kislány is a sérültek között",
+    "link": "https://maszol.ro/belfold/Sulyos-baleset-egy-ember-meghalt-harman-korhazba-kerultek",
+    "description": "FRISSÍTVE – Súlyos baleset: egy ember meghalt, 11 éves kislány is a sérültek között",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_baleset_isudj_.jpg",
+    "published": "2026-12-11T22:56:27.621083+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Cărbunaru: az új energiaügyi miniszter kinevezése nem változtat a kormány politikai összetételén",
+    "link": "https://maszol.ro/belfold/Carbunaru-az-uj-energiaugyi-miniszter-kinevezese-nem-valtoztat-a-kormany-politikai-osszetetelen",
+    "description": "Cărbunaru: az új energiaügyi miniszter kinevezése nem változtat a kormány politikai összetételén",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_914854503_1707111090780690_8880444844819147613_n.jpg",
+    "published": "2026-12-11T22:56:27.621007+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Bírósági indoklásra vár a minisztérium a sertéshús forgalmazásáról szóló rendelet módosításához",
+    "link": "https://maszol.ro/belfold/Birosagi-indoklasra-var-a-miniszterium-a-serteshus-forgalmazasarol-szolo-rendelet-modositasahoz",
+    "description": "Bírósági indoklásra vár a minisztérium a sertéshús forgalmazásáról szóló rendelet módosításához",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_pexels-filirovska-8251005.jpg",
+    "published": "2026-12-11T22:56:27.620891+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Magyarázza a büntetéseket a futballszövetség",
+    "link": "https://maszol.ro/sport/Magyarazza-a-bunteteseket-a-futballszovetseg",
+    "description": "Magyarázza a büntetéseket a futballszövetség",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_926503132_1565920188898599_4065918170101642528_n.jpg",
+    "published": "2026-12-11T22:56:27.620826+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Költségvetés-kiigazítás helyett célzott finanszírozás",
+    "link": "https://maszol.ro/gazdasag/Koltsegvetes-kiigazitas-helyett-celzott-finanszirozas",
+    "description": "Költségvetés-kiigazítás helyett célzott finanszírozás",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_dan_carbunaru_govro_2.jpg",
+    "published": "2026-12-11T22:56:27.620754+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Elhallgathatnak a fegyverek az ünnepek alatt",
+    "link": "https://maszol.ro/kulfold/Elhallgathatnak-a-fegyverek-az-unnepek-alatt",
+    "description": "Elhallgathatnak a fegyverek az ünnepek alatt",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_HYit5WFXEAEcvv1.jpg",
+    "published": "2026-12-11T22:56:27.620547+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] PNRR: Több pénzt kap Románia mint várták",
+    "link": "https://maszol.ro/gazdasag/PNRR-Tobb-penzt-kap-Romania-mint-vartak",
+    "description": "PNRR: Több pénzt kap Románia mint várták",
+    "image": "https://maszol.ro/resized/2026_December/11/cikksmall_913467204_1457669679867155_5795654680779015933_n.jpg",
+    "published": "2026-12-11T22:56:27.620462+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Mi fér bele egy kávéba? Mogács Dániel humorista-színésszel beszélgetünk szombaton a Maszolon",
+    "link": "https://maszol.ro/eletmod/Mi-fer-bele-egy-kaveba-Mogacs-Daniel-humorista-szinesszel-beszelgettunk",
+    "description": "Mi fér bele egy kávéba? Mogács Dániel humorista-színésszel beszélgetünk szombaton a Maszolon",
+    "image": "https://maszol.ro/uploads/2026_December/09/kavezas_honlap_(8).png",
+    "published": "2026-12-11T22:56:27.620353+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] A választókkal való párbeszéd és a viták vállalása javíthat az RMDSZ megítélésén",
+    "link": "https://maszol.ro/belfold/A-valasztokkal-valo-parbeszed-es-a-vitak-vallalasa-segithet-az-RMDSZ-megitelesenek",
+    "description": "Costin Ciobanu politológus szerint az RMDSZ jelenléte a törvényhozásban „pozitív a demokráciánk számára”.",
+    "image": "https://maszol.ro/resized/2026_December/11/cikk_parlament.jpg",
+    "published": "2026-12-11T22:56:27.002226+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Opcionális lesz a helyi adók inflációkövető emelése",
+    "link": "https://maszol.ro/belfold/Opcionalis-lesz-a-helyi-adok-inflaciokoveto-emelese",
+    "description": "Opcionális lesz a helyi adók inflációkövető emelése",
+    "image": "https://maszol.ro/resized/2026_December/11/cikk_adok_illetekek_varad_.png",
+    "published": "2026-12-11T22:56:27.002110+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
+    "title": "[Maszol] Kelemen Hunor: az RMDSZ-nek meg kell hallania a kritikákat, változnia kell",
+    "link": "https://maszol.ro/belfold/Kelemen-Hunor-nepszavazas-nelkul-nem-lehet-atrajzolni-a-terkepet",
+    "description": "Kelemen Hunor: az RMDSZ-nek meg kell hallania a kritikákat, változnia kell",
+    "image": "https://maszol.ro/uploads/2026_December/11/3a2ae0b1-5baa-4c33-832a-b8ffc4a22615.jpg",
+    "published": "2026-12-11T22:56:27.001976+00:00",
+    "author": "Maszol",
+    "category": "Maszol"
+  },
+  {
     "title": "[Maszol] Kutatás: a nemzeti felsőbbrendűség érzése erősen befolyásolja a romániai választói preferenciákat",
     "link": "https://maszol.ro/belfold/Kutatas-a-nemzeti-felsobbrenduseg-erzese-erosen-befolyasolja-a-romaniai-valasztoi-preferenciakat",
     "description": "Kutatás: a nemzeti felsőbbrendűség érzése erősen befolyásolja a romániai választói preferenciákat",
@@ -1508,330 +1796,6 @@
     "description": "Bosszúból tett bejelentés miatt 25 család maradt fűtés és meleg víz nélkül Baróton",
     "image": "https://maszol.ro/resized/2026_December/01/cikksmall_futes_futotest_agerpres.jpg",
     "published": "2026-12-07T02:16:57.394506+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Az AUR bizalmatlansági indítványt nyújt be a védelmi miniszter ellen",
-    "link": "https://maszol.ro/belfold/Az-AUR-bizalmatlansagi-inditvanyt-nyujt-be-a-vedelmi-miniszter-ellen",
-    "description": "Az AUR bizalmatlansági indítványt nyújt be a védelmi miniszter ellen",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_simion_fb.jpg",
-    "published": "2026-12-06T19:55:44.603310+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Eredeti: tűzoltóautóval, traktoros kísérettel érkezett a Mikulás Gelencére",
-    "link": "https://maszol.ro/belfold/Eredeti-tuzoltoautoval-traktoros-kiserettel-erkezett-a-Mikulas-Gelencere",
-    "description": "Eredeti: tűzoltóautóval, traktoros kísérettel érkezett a Mikulás Gelencére",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_01gelence.jpg",
-    "published": "2026-12-06T19:55:44.603269+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Két évvel az elnökválasztás érvénytelenítése után is sok a kérdés",
-    "link": "https://maszol.ro/belfold/Ket-evvel-az-elnokvalasztas-ervenytelenitese-utan-is-sok-a-kerdes",
-    "description": "Két évvel az elnökválasztás érvénytelenítése után is sok a kérdés",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_calin_georgescu_260922_agerpres_(2).jpg",
-    "published": "2026-12-06T19:55:44.602773+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Benedek Elek eddig kevésbé ismert arcát mutatja be ükunokája emlékkönyve",
-    "link": "https://maszol.ro/kultura/Benedek-Elek-eddig-kevesbe-ismert-arcat-mutatja-be-ukunokaja-emlekkonyve",
-    "description": "Benedek Elek eddig kevésbé ismert arcát mutatja be ükunokája emlékkönyve",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_Benedek_Elek_(1924).jpg",
-    "published": "2026-12-06T19:55:44.602735+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Nem neveljük véleménymondásra a gyerekeket – Interjú Zárug Berni drámaíróval, drámapedagógussal",
-    "link": "https://maszol.ro/belfold/Interju-Zarug-Berni-dramairoval-dramapedagogussal-Nem-neveljuk-velemenymondasra-a-gyerekeket",
-    "description": "Nem neveljük véleménymondásra a gyerekeket – Interjú Zárug Berni drámaíróval, drámapedagógussal",
-    "image": "https://maszol.ro/resized/2026_november_/17/cikksmall_pexels-cottonbro-6726834.jpg",
-    "published": "2026-12-06T19:55:44.602696+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Halálra gázolt a vonat egy harmincéves férfit",
-    "link": "https://maszol.ro/belfold/Halalra-gazolt-a-vonat-egy-harminceves-ferfit",
-    "description": "Halálra gázolt a vonat egy harmincéves férfit",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_vasutisin_Pixabay.jpg",
-    "published": "2026-12-06T19:55:44.602655+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Mikulásvárás és adventi gyertyagyújtás tette ünnepivé a szombat estét Kézdivásárhelyen (VIDEÓ)",
-    "link": "https://maszol.ro/belfold/Mikulasvaras-es-adventi-gyertyagyujtas-tette-unnepive-a-szombat-estet-Kezdivasarhelyen",
-    "description": "Mikulásvárás és adventi gyertyagyújtás tette ünnepivé a szombat estét Kézdivásárhelyen (VIDEÓ)",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_mikulas01.jpg",
-    "published": "2026-12-06T19:55:44.602614+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Az energiaügyi tárca vezetésének rendezését sürgeti a volt miniszter",
-    "link": "https://maszol.ro/belfold/Az-energiaugyi-tarca-vezetesenek-rendezeset-surgeti-a-volt-miniszter",
-    "description": "Az energiaügyi tárca vezetésének rendezését sürgeti a volt miniszter",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_burduja_fb.jpg",
-    "published": "2026-12-06T19:55:44.602569+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Az ukrajnai háború áldozataiért és a gázai civilekért imádkozott XIV. Leó pápa",
-    "link": "https://maszol.ro/kulfold/Az-ukrajnai-haboru-aldozataiert-es-a-gazai-civilekert-imadkozott-XIV-Leo-papa",
-    "description": "Az ukrajnai háború áldozataiért és a gázai civilekért imádkozott XIV. Leó pápa",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_leo_papa_vatikan_husvethetfo_260406_agerpres_epa.jpg",
-    "published": "2026-12-06T19:55:44.602527+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Holtan találtak egy férfit a hegyekben, a halál oka egyelőre nem ismert",
-    "link": "https://maszol.ro/belfold/Holtan-talaltak-egy-ferfit-a-hegyekben-keresik-a-halal-okat",
-    "description": "Holtan találtak egy férfit a hegyekben, a halál oka egyelőre nem ismert",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_935720934_1646333123117015_1050016685163702850_n.jpg",
-    "published": "2026-12-06T19:55:44.602472+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] A befagyasztott orosz vagyonból finanszíroznák Ukrajna újjáépítését volt birt miniszterek",
-    "link": "https://maszol.ro/kulfold/A-befagyasztott-orosz-vagyonbol-finansziroznak-Ukrajna-ujjaepiteset-volt-birt-miniszterek",
-    "description": "A befagyasztott orosz vagyonból finanszíroznák Ukrajna újjáépítését volt birt miniszterek",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_20220710_CsaszivJar_Donyeck_Ukrajna_haboru_bombatalalat_agerEPA.jpg",
-    "published": "2026-12-06T19:55:44.602415+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Újabb öt évig Medvegyev vezeti az Egységes Oroszország pártot",
-    "link": "https://maszol.ro/kulfold/Ujabb-ot-evig-Medvegyev-vezeti-az-Egyseges-Oroszorszag-partot",
-    "description": "Újabb öt évig Medvegyev vezeti az Egységes Oroszország pártot",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_medvegyev.jpg",
-    "published": "2026-12-06T19:55:44.602374+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] A PSD volt energiaügyi minisztere is megszólalt Chisăliţă lemondása után",
-    "link": "https://maszol.ro/belfold/A-PSD-volt-energiaugyi-minisztere-is-megszolalt-Chisalita-lemondasa-utan",
-    "description": "A PSD volt energiaügyi minisztere is megszólalt Chisăliţă lemondása után",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_bogan_ivan_fb.jpg",
-    "published": "2026-12-06T19:55:44.602332+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Továbbra is járhat a havi 50 lejes támogatás a villanyszámlák kifizetésére",
-    "link": "https://maszol.ro/belfold/Tovabbra-is-jarhat-a-havi-50-lejes-tamogatas-a-villanyszamlak-kifizetesere",
-    "description": "Továbbra is járhat a havi 50 lejes támogatás a villanyszámlák kifizetésére",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_villanyora_aram_elektromos_energia_pixabay.jpg",
-    "published": "2026-12-06T19:55:44.602289+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Felújították a nagyvárad-olaszi református templomot",
-    "link": "https://maszol.ro/belfold/Felujitottak-a-nagyvarad-olaszi-reformatus-templomot",
-    "description": "Befejeződött a nagyvárad-olaszi református templom felújítása, ezzel teljessé vált az a 2022-ben kezdődött program.",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_nagyvarad_templom_cseke_attila_fb.jpg",
-    "published": "2026-12-06T19:55:44.602134+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Zavaró magyar és német helységnév – Fekete festékkel „oldották meg” a problémát",
-    "link": "https://maszol.ro/belfold/Zavaro-magyar-es-nemet-helysegnev-Fekete-festekkel-oldottak-meg-a-problemat",
-    "description": "Zavaró magyar és német helységnév – Fekete festékkel „oldották meg” a problémát",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_9b719d6a-d3f2-4f0f-978e-cd122aa823bc.jpg",
-    "published": "2026-12-06T19:55:44.602080+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Nem enged a tél – Ilyen lesz az időjárás következő héten",
-    "link": "https://maszol.ro/belfold/Nem-enged-a-tel-Ilyen-lesz-az-idojaras-kovetkezo-heten",
-    "description": "Nem enged a tél – Ilyen lesz az időjárás következő héten",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_vlad-fara-tel_havazas_unsplash.jpg",
-    "published": "2026-12-06T19:55:44.602027+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] „Ezek a falak át vannak itatva imával” – Újra élet költözne a csíksomlyói Szent Klára Házba",
-    "link": "https://maszol.ro/eletmod/Ezek-a-falak-at-vannak-itatva-imaval-Ujra-elet-koltozne-a-csiksomlyoi-Szent-Klara-Hazba",
-    "description": "Az eseményeket többnyire a Szent Klára Ház hivatalos közösségi oldalán hirdetik meg, így azok bárki számára elérhetők.",
-    "image": "https://maszol.ro/resized/2026_november_/23/cikk_WhatsApp_Image_2026-11-23_at_13-58-26.jpg",
-    "published": "2026-12-06T19:55:44.601936+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Romániában büntetik az egyik legkeményebben a téli gumi hiányát",
-    "link": "https://maszol.ro/belfold/Romaniaban-buntetik-az-egyik-legkemenyebben-a-teli-gumi-hianyat",
-    "description": "Romániában büntetik az egyik legkeményebben a téli gumi hiányát",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_teli_gumi_gumicsere_autokerek_pixabay.jpg",
-    "published": "2026-12-06T11:27:12.522644+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Két autó ütközött Háromszéken: lezárták a forgalmat Ozsdola közelében",
-    "link": "https://maszol.ro/belfold/Ket-auto-utkozott-Ozsdola-kozeleben-lezartak-a-forgalmat",
-    "description": "Két autó ütközött Háromszéken: lezárták a forgalmat Ozsdola közelében",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_mento-pexels.jpg",
-    "published": "2026-12-06T11:27:12.522596+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Erdély legjei: a roráté, vagyis az „angyali mise”",
-    "link": "https://maszol.ro/kultura/Erdely-legjei-a-rorate-vagyis-az-angyali-mise",
-    "description": "Erdély legjei: a roráté, vagyis az „angyali mise”",
-    "image": "https://maszol.ro/resized/2022December/18/cikksmall_rorate_01.jpg",
-    "published": "2026-12-06T11:27:12.522015+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Jogosítvány nélküli sofőr húzta a gumiabroncson ülő tinédzsert: a 16 éves halálával végződött a téli móka",
-    "link": "https://maszol.ro/belfold/Jogositvany-nelkuli-sofor-huzta-a-gumiabroncson-ulo-tinedzsert-a-16-eves-halalaval-vegzodott-a-teli-moka",
-    "description": "Jogosítvány nélküli sofőr húzta a gumiabroncson ülő tinédzsert: a 16 éves halálával végződött a téli móka",
-    "image": "https://maszol.ro/resized/2026_november_/30/cikksmall_mento_Facebook_ambulanta_(1)_(2).jpg",
-    "published": "2026-12-06T11:27:12.521974+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Ekkor utalják a decemberi nyugdíjakat – Érkezik a 300–500 lejes egyszeri támogatás is",
-    "link": "https://maszol.ro/belfold/Ekkor-utaljak-a-decemberi-nyugdijakat-Erkezik-a-300500-lejes-egyszeri-tamogatas-is",
-    "description": "Ekkor utalják a decemberi nyugdíjakat – Érkezik a 300–500 lejes egyszeri támogatás is",
-    "image": "https://maszol.ro/resized/2026_november_/30/cikksmall_nyugdij_nyugdijszelveny_orszagos_nyugdijpenztar_facebook.jpg",
-    "published": "2026-12-06T11:27:12.521914+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Fontos: még az autó tetején maradt hó miatt is megbüntethetik a sofőröket",
-    "link": "https://maszol.ro/belfold/Fontos-meg-az-auto-tetejen-maradt-ho-miatt-is-megbuntethetik-a-soforoket",
-    "description": "Fontos: még az autó tetején maradt hó miatt is megbüntethetik a sofőröket",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_auto_havazas_unsplash.jpg",
-    "published": "2026-12-06T11:27:12.521813+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Egy idős nő elszenesedett holttestét találták meg a leégett házban",
-    "link": "https://maszol.ro/belfold/Egy-idos-no-elszenesedett-holttestet-talaltak-meg-a-leegett-hazban",
-    "description": "Egy idős nő elszenesedett holttestét találták meg a leégett házban",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_tuzoltok_tuz_pompieri_illusztracio_ISU_Prahova.jpg",
-    "published": "2026-12-06T11:27:12.521772+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Tizennégy embert mentettek ki a hegyimentők az elmúlt 24 órában",
-    "link": "https://maszol.ro/belfold/Tizennegy-embert-mentettek-ki-a-hegyimentok-az-elmult-24-oraban",
-    "description": "Tizennégy embert mentettek ki a hegyimentők az elmúlt 24 órában",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_salvamont_fb.jpg",
-    "published": "2026-12-06T11:27:12.521681+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Lehetséges légi célpontot észleltek a Duna-deltánál vasárnap reggel",
-    "link": "https://maszol.ro/belfold/Lehetseges-legi-celpontot-eszleltek-a-Duna-deltanal-vasarnap-reggel",
-    "description": "Lehetséges légi célpontot észleltek a Duna-deltánál vasárnap reggel",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_f16_mapn_facebook.jpg",
-    "published": "2026-12-06T11:27:12.521640+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Megharapta a medve egy férfi vállát, a sérültet kórházba szállították",
-    "link": "https://maszol.ro/belfold/Megharapta-a-medve-egy-ferfi-vallat-a-serult-korhazba-kerul",
-    "description": "Megharapta a medve egy férfi vállát, a sérültet kórházba szállították",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_medve_erdo_tel_medvetamadas_ho_Dezso_Laszlo_(12).jpg",
-    "published": "2026-12-06T11:27:12.521599+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Lemondott az energiaügyi miniszter, a kormányfő veszi át ideiglenesen a tárca vezetését",
-    "link": "https://maszol.ro/belfold/Lemondott-az-energiaugyi-miniszter-a-kormanyfo-veszi-at-ideiglenesen-a-tarca-vezeteset",
-    "description": "Lemondott az energiaügyi miniszter, a kormányfő veszi át ideiglenesen a tárca vezetését",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_922779566_2937573086642353_4367037827089894664_n.jpg",
-    "published": "2026-12-06T11:27:12.521551+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Több mint 1,5 millió tinédzser fiókját törölte az ausztrál közösségi oldalakról a Meta",
-    "link": "https://maszol.ro/kulfold/Tobb-mint-15-millio-tinedzser-fiokjat-torolte-az-ausztral-kozossegi-oldalakrol-a-Meta",
-    "description": "Több mint 1,5 millió tinédzser fiókját törölte az ausztrál közösségi oldalakról a Meta",
-    "image": "https://maszol.ro/resized/2026_December/06/cikksmall_telefon_Pixabay_(1).jpg",
-    "published": "2026-12-06T11:27:12.521505+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Újabb ritka betegség diagnosztizálását és kezelését teszik lehetővé Csíkszeredában",
-    "link": "https://maszol.ro/belfold/Ujabb-ritka-betegseg-diagnosztizalasat-es-kezeleset-teszik-lehetove-Csikszeredaban",
-    "description": "Újabb ritka betegség diagnosztizálását és kezelését teszik lehetővé Csíkszeredában",
-    "image": "https://maszol.ro/uploads/2026_December/06/korhaz_csik_(1).jpg",
-    "published": "2026-12-06T11:27:12.521271+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Határon túli támogatások Felvidéken – Mi velük a probléma?",
-    "link": "https://maszol.ro/kulfold/Hataron-tuli-tamogatasok-Felvideken-Mi-veluk-a-problema",
-    "description": "Az öt tételből álló elemzésében arra tesznek kísérletet, hogy áttekintsék, milyen gondok, miféle talányok övezik Budapest korábbi nemzetpolitikai jellegű támogatási gyakorlatát.",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_Foto4__-_Stadion_Komaromban.png",
-    "published": "2026-12-06T11:27:11.895784+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Szent Miklóstól a Mikulásig: ma van a jóság és az ajándékozás ünnepe",
-    "link": "https://maszol.ro/kultura/Szent-Miklostol-a-Mikulasig-ma-van-a-josag-es-az-ajandekozas-unnepe",
-    "description": "Szent Miklóstól a Mikulásig: ma van a jóság és az ajándékozás ünnepe",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_Fra_Angelico_086.jpg",
-    "published": "2026-12-06T11:27:11.895731+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Jelentősen csökkentenék az engedély nélküli építkezések minimális bírságát",
-    "link": "https://maszol.ro/belfold/Jelentosen-csokkentenek-az-engedely-nelkuli-epitkezesek-minimalis-birsagat",
-    "description": "Jelentősen csökkentenék az engedély nélküli építkezések minimális bírságát",
-    "image": "https://maszol.ro/resized/2026_December/06/cikk_epit_munkas_Pexels.jpg",
-    "published": "2026-12-06T11:27:11.895673+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] A X-Faktor döntőjébe jutott a székelyudvarhelyi Kristóf Rebeka",
-    "link": "https://maszol.ro/kultura/A-X-Faktor-dontojebe-jutott-a-szekelyudvarhelyi-Kristof-Rebeka",
-    "description": "A X-Faktor döntőjébe jutott a székelyudvarhelyi Kristóf Rebeka",
-    "image": "https://maszol.ro/uploads/2026_December/06/922538848_1680576950288627_7273094786403506876_n.jpg",
-    "published": "2026-12-06T11:27:11.895568+00:00",
-    "author": "Maszol",
-    "category": "Maszol"
-  },
-  {
-    "title": "[Maszol] Veszélybe kerülhet az olcsó repülés Európában",
-    "link": "https://maszol.ro/kulfold/Veszelybe-kerulhet-az-olcso-repules-Europaban",
-    "description": "Az európai légiközlekedési piac átalakulása már megkezdődött, a gyengébb pénzügyi helyzetben lévő vállalatok egy része eltűnhet.",
-    "image": "https://maszol.ro/resized/2026_December/03/cikk_norse_davidcook_fboldal.jpg",
-    "published": "2026-12-06T11:27:11.268654+00:00",
     "author": "Maszol",
     "category": "Maszol"
   }
