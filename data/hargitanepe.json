@@ -1,5 +1,86 @@
 [
   {
+    "title": "[Hargita Népe] Hétnapos rendezvény és szilveszteri program",
+    "link": "https://hargitanepe.ro/karacsonyi-vasar-kezdodik-udvarhelyen",
+    "description": "Hétnapos rendezvény és szilveszteri program",
+    "image": "https://hargitanepe.ro/images/data/423x222/1797409140_0_karacsonyivasarsajttaj_hi01_web.jpg",
+    "published": "2026-12-16T23:47:44.077220+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Helyt adott László Szabolcs fellebbezésének a Marosvásárhelyi Ítélőtábla",
+    "link": "https://hargitanepe.ro/visszater-az-udvarhelyi-helyi-rendorseg-elere",
+    "description": "Helyt adott László Szabolcs fellebbezésének a Marosvásárhelyi Ítélőtábla",
+    "image": "https://hargitanepe.ro/images/data/423x222/1786096528_0_1762845636_06_07_helyirendorseg_hi17_cm.jfif",
+    "published": "2026-12-16T23:47:44.077160+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Új módszer a székelyudvarhelyi kórháznál",
+    "link": "https://hargitanepe.ro/kevesbe-invaziv-legcsometszesi-metodus",
+    "description": "Új módszer a székelyudvarhelyi kórháznál",
+    "image": "https://hargitanepe.ro/images/data/423x222/1797410145_0_korhaz_udv_FB_web.jpg",
+    "published": "2026-12-16T23:47:44.077099+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Házhoz viszik a segítséget a falvakban",
+    "link": "https://hargitanepe.ro/bovulhet-a-kozossegi-egeszsegugyi-ellatas-hargita-megyeben",
+    "description": "Házhoz viszik a segítséget a falvakban",
+    "image": "https://hargitanepe.ro/images/data/423x222/1797410579_1_kozossegi_asszisztens_lfcs-5-_web.jpg",
+    "published": "2026-12-16T23:47:44.077035+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Számokban a tevékenység",
+    "link": "https://hargitanepe.ro/hirek/friss/hateves-a-project-bag",
+    "description": "Számokban a tevékenység",
+    "image": "https://hargitanepe.ro/images/data/423x222/1797412469_0_projectbag_fotoprojectbag_001_web.jpg",
+    "published": "2026-12-16T23:47:44.076678+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] A világ száz legjobbja között",
+    "link": "https://hargitanepe.ro/hirek/kiemelt/nemzetkozi-elvonalban-az-olaszteleki-daniel-kastely-2026-12-16",
+    "description": "A világ száz legjobbja között",
+    "image": "https://hargitanepe.ro/assets/img/gallery-tag.svg",
+    "published": "2026-12-16T23:47:44.076616+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Beszélgetés Petrás Mária Kossuth-díjas népdalénekessel",
+    "link": "https://hargitanepe.ro/hirek/kiemelt/a-moldvai-gyermekkor-oroksegerol-2026-12-16",
+    "description": "Beszélgetés Petrás Mária Kossuth-díjas népdalénekessel",
+    "image": "https://hargitanepe.ro/images/data/423x222/1797413867_0_petrasmaria_fotoadamgyula_003_web.jpg",
+    "published": "2026-12-16T23:47:44.076550+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] 6. rész",
+    "link": "https://hargitanepe.ro/hirek/kiemelt/nyitra-2026-12-16",
+    "description": "6. rész",
+    "image": "https://hargitanepe.ro/images/data/423x222/1797412218_0_pozsony9.jpg",
+    "published": "2026-12-16T23:47:44.076486+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Az egynapos utazás trend",
+    "link": "https://hargitanepe.ro/hirek/kiemelt/keves-idobol-nagy-elmeny-2026-12-16",
+    "description": "Az egynapos utazás trend",
+    "image": "https://hargitanepe.ro/images/data/1200x630/1797415674_0_13_magazin_egynapos_magnific1_dec_16.jpg",
+    "published": "2026-12-16T23:47:44.076405+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
     "title": "[Hargita Népe] Több sertést és szárnyast,  kevesebb marhát és juhot vágtak",
     "link": "https://hargitanepe.ro/tobb-sertest-es-szarnyast-kevesebb-marhat-es-juhot-vagtak-2026-10-27",
     "description": "Több sertést és szárnyast,  kevesebb marhát és juhot vágtak",
@@ -869,222 +950,6 @@
     "description": "Télen a legtöbb otthonban a kályhák, kazánok, esetenként kandallók adják a meleget, az eltüzelt fa után pedig jó adag hamu marad, amely rendszerint a kukában vagy a kert végében végzi. Nagyszüleink azonban még sokoldalúan hasznosították, hisz régen lúgot készítettek belőle, mostak és súroltak vele, de leggyakrabban a földbe juttatták. Mielőtt tehát megszabadulnánk tőle, gondoljuk át: a szürke por talán többet ér, mint gondolnánk.",
     "image": "https://hargitanepe.ro/images/data/1200x630/1796981064_0_felido_magnific.jpg",
     "published": "2026-12-12T13:52:28.964384+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Beszélgetés Albert-Homonnai Márton építésszel",
-    "link": "https://hargitanepe.ro/a-helyreallitasnak-egy-titka-van-jol-kell-csinalni",
-    "description": "Beszélgetés Albert-Homonnai Márton építésszel",
-    "image": "https://hargitanepe.ro/images/data/423x222/1791450013_0_adorjankuriaregi_web.jpg",
-    "published": "2026-12-11T22:56:28.687474+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] A nagygalambfalvi park a tervezők szemével",
-    "link": "https://hargitanepe.ro/barangolas-az-irodalom-es-egyeb-kalandok-osvenyen",
-    "description": "A nagygalambfalvi park a tervezők szemével",
-    "image": "https://hargitanepe.ro/images/data/423x222/1793710415_0_cimlapra.jpeg",
-    "published": "2026-12-11T22:56:28.687404+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Jelentősen nőtt a fakitermelés a tavaly",
-    "link": "https://hargitanepe.ro/jelentosen-nott-a-fakitermeles-a-tavaly-2026-10-27",
-    "description": "Jelentősen nőtt a fakitermelés a tavaly",
-    "image": "https://hargitanepe.ro/images/data/423x222/1793093865_0__3_tuzifa_hirolyam.jpg",
-    "published": "2026-12-11T22:56:28.687286+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Országosan nőtt a mezőgazdaság termelési értéke, de…",
-    "link": "https://hargitanepe.ro/a-kozponti-regioban-visszaesest-mertek-2026-11-24",
-    "description": "Országosan nőtt a mezőgazdaság termelési értéke, de…",
-    "image": "https://hargitanepe.ro/images/data/423x222/1795510387_0__3_mezogazdasag_burgonyatermesztes_lfcs-5-.jpg",
-    "published": "2026-12-11T22:56:28.687141+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Kedvezett az időjárás a betakarítási munkálatoknak",
-    "link": "https://hargitanepe.ro/jo-termes-nehez-ertekesites-2026-11-24",
-    "description": "Kedvezett az időjárás a betakarítási munkálatoknak",
-    "image": "https://hargitanepe.ro/images/data/423x222/1795510524_0__2_termesatlag_pityokaszedes_lfcs-4-.jpg",
-    "published": "2026-12-11T22:56:28.687085+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Csángó sajtkészítő a vikingek földjén",
-    "link": "https://hargitanepe.ro/csango-sajtkeszito-a-vikingek-foldjen-2026-11-24",
-    "description": "Csángó sajtkészítő a vikingek földjén",
-    "image": "https://hargitanepe.ro/images/data/423x222/1795512141_0__4_norveg",
-    "published": "2026-12-11T22:56:28.687011+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Mit nézzünk a tévében?",
-    "link": "https://hargitanepe.ro/2026-12-10-mit-nezzunk-a-teveben-2026-12-10",
-    "description": "Mit nézzünk a tévében?",
-    "image": "https://hargitanepe.ro/images/data/423x222/1675756532_sportkozv.jpg",
-    "published": "2026-12-11T22:56:28.686699+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Udvarhelyen készülnek az U19-es teqballosok",
-    "link": "https://hargitanepe.ro/a-kontinenstornara-hangolnak",
-    "description": "Udvarhelyen készülnek az U19-es teqballosok",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796974282_0_ifiteqball_GTS_1210_GTT.jpg",
-    "published": "2026-12-11T22:56:28.686647+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Sakksuli (755.)",
-    "link": "https://hargitanepe.ro/sakksuli-755",
-    "description": "Sakksuli (755.)",
-    "image": "https://hargitanepe.ro/images/data/1200x630/1796980418_0_Sakksuli_abra_755_2026_12_11.jpg",
-    "published": "2026-12-11T22:56:28.686596+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Levegőztetés 2030",
-    "link": "https://hargitanepe.ro/levegoztetes-2030-2026-12-10",
-    "description": "Levegőztetés 2030",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796899746_0_konczy.jpg",
-    "published": "2026-12-11T22:56:28.686544+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Fărăszkóp",
-    "link": "https://hargitanepe.ro/faraszkop-2026-12-10",
-    "description": "Fărăszkóp",
-    "image": "https://hargitanepe.ro/images/data/423x222/1700822540_nyilas.jpg",
-    "published": "2026-12-11T22:56:28.686485+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Megjelent Bajna György Elmesélések című könyve",
-    "link": "https://hargitanepe.ro/a-gyulolet-helyett-valasszuk-a-szeretetet",
-    "description": "Megjelent Bajna György Elmesélések című könyve",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796973473_0_gyergyo_bajnagyorgykonyvbemutato1_bph_web.jpg",
-    "published": "2026-12-11T22:56:28.686348+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Hétvégére megnyitják a Csipike sípályát",
-    "link": "https://hargitanepe.ro/hetvegere-megnyitjak-a-csipike-sipalyat",
-    "description": "Hétvégére megnyitják a Csipike sípályát",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796973845_0_Hrfurdo_Csipike_hetvege_kepernyomentes_webcam1_web.jpg",
-    "published": "2026-12-11T22:56:28.686285+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Új vasúti menetrend lép életbe vasárnaptól",
-    "link": "https://hargitanepe.ro/kolozsvarig-kozlekedik-ket-jarat",
-    "description": "Új vasúti menetrend lép életbe vasárnaptól",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796975160_0_vasutallomas_csik_lfcs-10-_web.jpg",
-    "published": "2026-12-11T22:56:28.686119+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Véget ért az igazgatói versenyvizsga",
-    "link": "https://hargitanepe.ro/veget-ert-az-igazgatoi-versenyvizsga",
-    "description": "Véget ért az igazgatói versenyvizsga",
-    "image": "https://hargitanepe.ro/images/data/423x222/1789541788_0_igazgatoiroda_hi01_web.jpg",
-    "published": "2026-12-11T22:56:28.686064+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Indulhat a Tamási leomlott bentlakásrészének újjáépítése, de nincs elég pénz a teljes felújításhoz",
-    "link": "https://hargitanepe.ro/50-millio-lejbol-35-all-rendelkezesre",
-    "description": "Indulhat a Tamási leomlott bentlakásrészének újjáépítése, de nincs elég pénz a teljes felújításhoz",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796976544_1_gimibentlakasdecember_hi06_web.jpg",
-    "published": "2026-12-11T22:56:28.686003+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] FöldMentor",
-    "link": "https://hargitanepe.ro/tobb-mint-szaz-diakot-dijaztak",
-    "description": "FöldMentor",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796977854_0_foldmentorudvarhelyhmt_ezthasznald_hi24_web.jpg",
-    "published": "2026-12-11T22:56:28.685912+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] 26,7 millió lejt fordított felszerelésre a Csíkszeredai Megyei Sürgősségi Kórház",
-    "link": "https://hargitanepe.ro/robotsebeszet-es-korszeru-onkologiai-eszkozok",
-    "description": "26,7 millió lejt fordított felszerelésre a Csíkszeredai Megyei Sürgősségi Kórház",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796989548_0_aafe7c5e-8f13-4810-a885-64c5fd412dbe.jfif",
-    "published": "2026-12-11T22:56:28.685852+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Fokozza ellenőrzéseit a rendőrség",
-    "link": "https://hargitanepe.ro/hirek/hargita-megye/szigoruan-fellepnek-az-illegalis-pirotechnikai-eszkozok-ellen",
-    "description": "Fokozza ellenőrzéseit a rendőrség",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796978881_2_rendorseg_pirotechnika_sza3_web.jpg",
-    "published": "2026-12-11T22:56:28.685631+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Lakossági kérésre szolgálják ki a biciklisek igényeit Csíkszeredában",
-    "link": "https://hargitanepe.ro/hirek/csikszek/kerekparszervizpontokat-alakitottak-ki",
-    "description": "Lakossági kérésre szolgálják ki a biciklisek igényeit Csíkszeredában",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796979124_1_kerekparosszervizpontok_vn_007_web.jpg",
-    "published": "2026-12-11T22:56:28.685566+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Vitatott amerikai–uniós kereskedelmi megállapodás",
-    "link": "https://hargitanepe.ro/hirek/kiemelt/nem-veszik-fel-romaniat-az-oecd-be",
-    "description": "Vitatott amerikai–uniós kereskedelmi megállapodás",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796979998_0_andrejplenkovic_fb_web.jpg",
-    "published": "2026-12-11T22:56:28.685468+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Ötven év a szeretet szolgálatában",
-    "link": "https://hargitanepe.ro/hirek/friss/aranymiset-unnepelt-tubak-laszlo",
-    "description": "Ötven év a szeretet szolgálatában",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796980238_0_tubaklaszlo2_foto_kaszonujfalviegyhazkozsegfb_web.jpg",
-    "published": "2026-12-11T22:56:28.685407+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] A Versenytanács javaslatai a fogyasztóknak",
-    "link": "https://hargitanepe.ro/hirek/kiemelt/erdemes-fix-aras-szerzodest-kotni",
-    "description": "A Versenytanács javaslatai a fogyasztóknak",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796980547_0_bogdanchiritoiu_consiliulconcurenteifb_web.jpg",
-    "published": "2026-12-11T22:56:28.685303+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Az öröm fényében folytatódik az advent",
-    "link": "https://hargitanepe.ro/hirek/kiemelt/mit-uzenhet-a-harmadik-gyertya",
-    "description": "Advent harmadik vasárnapján az adventi koszorún fellobban az örömöt jelképező gyertya lángja is. A karácsony közeledtével egyre inkább előtérbe kerül az öröm megélése, amely nem csupán az ünnep várásából fakad, hanem abból a hitből és bizalomból is, hogy Isten ígéretei beteljesednek az ember életében.",
-    "image": "https://hargitanepe.ro/images/data/1200x630/1796980756_0_adventigyertya_gergelymartonjpgweb.jpg",
-    "published": "2026-12-11T22:56:28.685223+00:00",
     "author": "Hargita Népe",
     "category": "Hargita Népe"
   }
