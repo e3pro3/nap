@@ -5,9 +5,53 @@
     <link>https://e3pro3.github.io/nap/feed.xml</link>
     <description>Automatically updated RSS feed</description>
     <language>hu</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:51:10 +0000</lastBuildDate>
     <generator>NAP RSS Generator v1.0</generator>
     <atom:link href="https://e3pro3.github.io/nap/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Hargita Népe] A nagygalambfalvi park a tervezők szemével</title>
+      <link>https://hargitanepe.ro/barangolas-az-irodalom-es-egyeb-kalandok-osvenyen</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/barangolas-az-irodalom-es-egyeb-kalandok-osvenyen</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1793710415_0_cimlapra.jpeg" /><br/>A nagygalambfalvi park a tervezők szemével]]></description>
+      <pubDate>Thu, 17 Dec 2026 04:51:10 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1793710415_0_cimlapra.jpeg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1793710415_0_cimlapra.jpeg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Hargita Népe] Országosan nőtt a mezőgazdaság termelési értéke, de…</title>
+      <link>https://hargitanepe.ro/a-kozponti-regioban-visszaesest-mertek-2026-11-24</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/a-kozponti-regioban-visszaesest-mertek-2026-11-24</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1795510387_0__3_mezogazdasag_burgonyatermesztes_lfcs-5-.jpg" /><br/>Országosan nőtt a mezőgazdaság termelési értéke, de…]]></description>
+      <pubDate>Thu, 17 Dec 2026 04:51:10 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1795510387_0__3_mezogazdasag_burgonyatermesztes_lfcs-5-.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1795510387_0__3_mezogazdasag_burgonyatermesztes_lfcs-5-.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Hargita Népe] Csángó sajtkészítő a vikingek földjén</title>
+      <link>https://hargitanepe.ro/csango-sajtkeszito-a-vikingek-foldjen-2026-11-24</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/csango-sajtkeszito-a-vikingek-foldjen-2026-11-24</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1795512141_0__4_norveg" /><br/>Csángó sajtkészítő a vikingek földjén]]></description>
+      <pubDate>Thu, 17 Dec 2026 04:51:10 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1795512141_0__4_norveg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1795512141_0__4_norveg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] FRISSÍTVE – Súlyos baleset: egy ember meghalt, 11 éves kislány is a sérültek között</title>
+      <link>https://maszol.ro/belfold/Sulyos-baleset-egy-ember-meghalt-harman-korhazba-kerultek</link>
+      <guid isPermaLink="true">https://maszol.ro/belfold/Sulyos-baleset-egy-ember-meghalt-harman-korhazba-kerultek</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/11/cikksmall_baleset_isudj_.jpg" /><br/>FRISSÍTVE – Súlyos baleset: egy ember meghalt, 11 éves kislány is a sérültek között]]></description>
+      <pubDate>Thu, 17 Dec 2026 04:51:09 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/11/cikksmall_baleset_isudj_.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/11/cikksmall_baleset_isudj_.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>[Hargita Népe] Hétnapos rendezvény és szilveszteri program</title>
       <link>https://hargitanepe.ro/karacsonyi-vasar-kezdodik-udvarhelyen</link>
@@ -403,50 +447,6 @@
       <author>Hargita Népe</author>
       <media:content url="https://hargitanepe.ro/images/data/423x222/1797409140_0_karacsonyivasarsajttaj_hi01_web.jpg" medium="image"/>
       <enclosure url="https://hargitanepe.ro/images/data/423x222/1797409140_0_karacsonyivasarsajttaj_hi01_web.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Dolgoznak az A8-as autópálya Hargita megyei szakaszain</title>
-      <link>https://hargitanepe.ro/hirek/kiemelt/parajdnal-a-talajt-vizsgaljak-gyergyoban-haladnak</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/hirek/kiemelt/parajdnal-a-talajt-vizsgaljak-gyergyoban-haladnak</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1797409664_0_autopalyatervezesparajdmellett_foto_cnir_web.jpg" /><br/>Dolgoznak az A8-as autópálya Hargita megyei szakaszain]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:45:41 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1797409664_0_autopalyatervezesparajdmellett_foto_cnir_web.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1797409664_0_autopalyatervezesparajdmellett_foto_cnir_web.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Helyt adott László Szabolcs fellebbezésének a Marosvásárhelyi Ítélőtábla</title>
-      <link>https://hargitanepe.ro/hirek/udvarhelyszek/visszater-az-udvarhelyi-helyi-rendorseg-elere</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/hirek/udvarhelyszek/visszater-az-udvarhelyi-helyi-rendorseg-elere</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1786096528_0_1762845636_06_07_helyirendorseg_hi17_cm.jfif" /><br/>Helyt adott László Szabolcs fellebbezésének a Marosvásárhelyi Ítélőtábla]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:45:41 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1786096528_0_1762845636_06_07_helyirendorseg_hi17_cm.jfif" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1786096528_0_1762845636_06_07_helyirendorseg_hi17_cm.jfif" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Házhoz viszik a segítséget a falvakban</title>
-      <link>https://hargitanepe.ro/hirek/hargita-megye/bovulhet-a-kozossegi-egeszsegugyi-ellatas-hargita-megyeben</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/hirek/hargita-megye/bovulhet-a-kozossegi-egeszsegugyi-ellatas-hargita-megyeben</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1797410579_1_kozossegi_asszisztens_lfcs-5-_web.jpg" /><br/>Házhoz viszik a segítséget a falvakban]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:45:41 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1797410579_1_kozossegi_asszisztens_lfcs-5-_web.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1797410579_1_kozossegi_asszisztens_lfcs-5-_web.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Új módszer a székelyudvarhelyi kórháznál</title>
-      <link>https://hargitanepe.ro/hirek/udvarhelyszek/kevesbe-invaziv-legcsometszesi-metodus</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/hirek/udvarhelyszek/kevesbe-invaziv-legcsometszesi-metodus</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1797410145_0_korhaz_udv_FB_web.jpg" /><br/>Új módszer a székelyudvarhelyi kórháznál]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:45:41 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1797410145_0_korhaz_udv_FB_web.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1797410145_0_korhaz_udv_FB_web.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
