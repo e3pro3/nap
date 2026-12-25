@@ -5,9 +5,31 @@
     <link>https://e3pro3.github.io/nap/feed.xml</link>
     <description>Automatically updated RSS feed</description>
     <language>hu</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:21:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:06:04 +0000</lastBuildDate>
     <generator>NAP RSS Generator v1.0</generator>
     <atom:link href="https://e3pro3.github.io/nap/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Hargita Népe] Skócia</title>
+      <link>https://hargitanepe.ro/skocia</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/skocia</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798014168_3_23926.jpg" /><br/>Skócia]]></description>
+      <pubDate>Fri, 25 Dec 2026 01:06:04 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1798014168_3_23926.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798014168_3_23926.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Mi fér bele egy kávéba? Rácz Norbert unitárius lelkésszel beszélgettünk</title>
+      <link>https://maszol.ro/eletmod/Mi-fer-bele-egy-kaveba-Racz-Norbert-unitarius-lelkesszel-beszelgettunk</link>
+      <guid isPermaLink="true">https://maszol.ro/eletmod/Mi-fer-bele-egy-kaveba-Racz-Norbert-unitarius-lelkesszel-beszelgettunk</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2023December/08/cikksmall_szombatra.png" /><br/>Mi fér bele egy kávéba? Rácz Norbert unitárius lelkésszel beszélgettünk]]></description>
+      <pubDate>Fri, 25 Dec 2026 01:06:03 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2023December/08/cikksmall_szombatra.png" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2023December/08/cikksmall_szombatra.png" type="image/png" length="0"/>
+    </item>
     <item>
       <title>[Hargita Népe] Séf és pincér, inox vezetősávon</title>
       <link>https://hargitanepe.ro/sef-es-pincer-inox-vezetosavon</link>
@@ -425,28 +447,6 @@
       <author>Maszol</author>
       <media:content url="https://maszol.ro/resized/2026_December/24/cikk_dan_facebook_Nicusor_Dan.jpg" medium="image"/>
       <enclosure url="https://maszol.ro/resized/2026_December/24/cikk_dan_facebook_Nicusor_Dan.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Maszol: Ennyi minden fért bele egy kávéba 2026-ban</title>
-      <link>https://maszol.ro/eletmod/Maszol-Ennyi-minden-fert-bele-egy-kaveba-2026-ben</link>
-      <guid isPermaLink="true">https://maszol.ro/eletmod/Maszol-Ennyi-minden-fert-bele-egy-kaveba-2026-ben</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/15/cikk_kavezas_bestof.png" /><br/>Vendégeink nemcsak sikereik mámoráról meséltek, hanem kételyeikről, veszteségeikről, szenvedélyeikről is, amelyek igazán mozgatják őket.]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:53:40 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/15/cikk_kavezas_bestof.png" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/15/cikk_kavezas_bestof.png" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Egyediség, régi és új találkozása</title>
-      <link>https://hargitanepe.ro/otthonunk-rolunk-mesel</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/otthonunk-rolunk-mesel</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1793711753_0_mozaik.jpg" /><br/>Egyediség, régi és új találkozása]]></description>
-      <pubDate>Thu, 24 Dec 2026 01:11:45 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1793711753_0_mozaik.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1793711753_0_mozaik.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
