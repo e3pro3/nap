@@ -5,9 +5,86 @@
     <link>https://e3pro3.github.io/nap/feed.xml</link>
     <description>Automatically updated RSS feed</description>
     <language>hu</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:06:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:56:02 +0000</lastBuildDate>
     <generator>NAP RSS Generator v1.0</generator>
     <atom:link href="https://e3pro3.github.io/nap/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Hargita Népe] Székely Konyha és Kert</title>
+      <link>https://hargitanepe.ro/lila-krumpli-fustolt-csulokkel</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/lila-krumpli-fustolt-csulokkel</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798019781_0_NIK_6558.jpg" /><br/>Székely Konyha és Kert]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:56:02 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1798019781_0_NIK_6558.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798019781_0_NIK_6558.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Hargita Népe] Kína</title>
+      <link>https://hargitanepe.ro/kina</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/kina</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798024492_2_Kina_Vizi_Abigel-1-_web.jpg" /><br/>Kína]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:56:02 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1798024492_2_Kina_Vizi_Abigel-1-_web.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798024492_2_Kina_Vizi_Abigel-1-_web.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] „Ez a szeretet ünnepe” – Nusi néni gyermekkori emlékei a karácsonyról</title>
+      <link>https://maszol.ro/videok/Ez-a-szeretet-unnepe-Nusi-neni-gyermekkori-emlekei-a-karacsonyrol</link>
+      <guid isPermaLink="true">https://maszol.ro/videok/Ez-a-szeretet-unnepe-Nusi-neni-gyermekkori-emlekei-a-karacsonyrol</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/02/video_kavezas_honlap_(7).png" /><br/>„Ez a szeretet ünnepe” – Nusi néni gyermekkori emlékei a karácsonyról]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/02/video_kavezas_honlap_(7).png" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/02/video_kavezas_honlap_(7).png" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Tragédia: két autó ütközött össze, mindkét sofőr a helyszínen meghalt</title>
+      <link>https://maszol.ro/belfold/Tragedia-ket-auto-utkozott-ossze-mindket-sofor-a-helyszinen-meghalt</link>
+      <guid isPermaLink="true">https://maszol.ro/belfold/Tragedia-ket-auto-utkozott-ossze-mindket-sofor-a-helyszinen-meghalt</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/19/cikksmall_ODAmaD00NDAmaGFzaD0zMWZmZTBkZjdiZTczN2U3MDJmODA2ZmNlNTkzYWY0Yw==-thumb.jpg" /><br/>Tragédia: két autó ütközött össze, mindkét sofőr a helyszínen meghalt]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/19/cikksmall_ODAmaD00NDAmaGFzaD0zMWZmZTBkZjdiZTczN2U3MDJmODA2ZmNlNTkzYWY0Yw==-thumb.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/19/cikksmall_ODAmaD00NDAmaGFzaD0zMWZmZTBkZjdiZTczN2U3MDJmODA2ZmNlNTkzYWY0Yw==-thumb.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Magyar gyerek is közreműködött a szentesti pápai misén</title>
+      <link>https://maszol.ro/kulfold/Magyar-gyerek-is-kozremukodott-a-szentesti-papai-misen</link>
+      <guid isPermaLink="true">https://maszol.ro/kulfold/Magyar-gyerek-is-kozremukodott-a-szentesti-papai-misen</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/25/cikksmall_papa_Facbook_EWTN_Vatican.jpg" /><br/>Magyar gyerek is közreműködött a szentesti pápai misén]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/25/cikksmall_papa_Facbook_EWTN_Vatican.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/25/cikksmall_papa_Facbook_EWTN_Vatican.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Üdvözölte az orosz-ukrán tűzszünetet az Európai Tanács, az Európai Bizottság és a NATO-főtitkár</title>
+      <link>https://maszol.ro/kulfold/Udvozolte-az-orosz-ukran-tuzszunetet-az-Europai-Tanacs-az-Europai-Bizottsag-es-a-NATO-fotitkar</link>
+      <guid isPermaLink="true">https://maszol.ro/kulfold/Udvozolte-az-orosz-ukran-tuzszunetet-az-Europai-Tanacs-az-Europai-Bizottsag-es-a-NATO-fotitkar</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/25/cikksmall_Ukrajna_pexels.jpg" /><br/>Üdvözölte az orosz-ukrán tűzszünetet az Európai Tanács, az Európai Bizottság és a NATO-főtitkár]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/25/cikksmall_Ukrajna_pexels.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/25/cikksmall_Ukrajna_pexels.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Újrakezdésre és reményre buzdított a latin pátriárka a betlehemi éjféli szentmisén.</title>
+      <link>https://maszol.ro/kulfold/Ujrakezdesre-es-remenyre-buzditott-a-latin-patriarka-a-betlehemi-ejfeli-szentmisen</link>
+      <guid isPermaLink="true">https://maszol.ro/kulfold/Ujrakezdesre-es-remenyre-buzditott-a-latin-patriarka-a-betlehemi-ejfeli-szentmisen</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/25/cikksmall_Pierbattista_Pizzaballa_Facebook_Vatican_News.jpg" /><br/>Újrakezdésre és reményre buzdított a latin pátriárka a betlehemi éjféli szentmisén.]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/25/cikksmall_Pierbattista_Pizzaballa_Facebook_Vatican_News.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/25/cikksmall_Pierbattista_Pizzaballa_Facebook_Vatican_News.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>[Hargita Népe] Skócia</title>
       <link>https://hargitanepe.ro/skocia</link>
@@ -370,83 +447,6 @@
       <author>Maszol</author>
       <media:content url="https://maszol.ro/resized/2026_December/24/cikksmall_Nagyszeben_facebook_Visit_Sibiu.jpg" medium="image"/>
       <enclosure url="https://maszol.ro/resized/2026_December/24/cikksmall_Nagyszeben_facebook_Visit_Sibiu.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Szoboszlai Dominik a világ 47. legjobb labdarúgója a The Guardian listája szerint</title>
-      <link>https://maszol.ro/sport/Szoboszlai-Dominik-a-vilag-47-legjobb-labdarugoja-a-The-Guardian-listaja-szerint</link>
-      <guid isPermaLink="true">https://maszol.ro/sport/Szoboszlai-Dominik-a-vilag-47-legjobb-labdarugoja-a-The-Guardian-listaja-szerint</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/24/cikksmall_931865085_1779305089840761_5920286739034573158_n_(1).jpg" /><br/>Szoboszlai Dominik a világ 47. legjobb labdarúgója a The Guardian listája szerint]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:53:40 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/24/cikksmall_931865085_1779305089840761_5920286739034573158_n_(1).jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/24/cikksmall_931865085_1779305089840761_5920286739034573158_n_(1).jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Szőcs Bernadette lett az év legjobb asztaliteniszezője</title>
-      <link>https://maszol.ro/sport/Szocs-Bernadette-lett-az-ev-legjobb-asztaliteniszezoje</link>
-      <guid isPermaLink="true">https://maszol.ro/sport/Szocs-Bernadette-lett-az-ev-legjobb-asztaliteniszezoje</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/24/cikksmall_937157137_2082314992444963_4526787317105967021_n.jpg" /><br/>Szőcs Bernadette lett az év legjobb asztaliteniszezője]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:53:40 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/24/cikksmall_937157137_2082314992444963_4526787317105967021_n.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/24/cikksmall_937157137_2082314992444963_4526787317105967021_n.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Közel két és fél évszázada nem látott szuperhold lesz szentestén az égbolton</title>
-      <link>https://maszol.ro/eletmod/Kozel-ket-es-fel-evszazada-nem-latott-szuperhold-lesz-szentesten-az-egbolton</link>
-      <guid isPermaLink="true">https://maszol.ro/eletmod/Kozel-ket-es-fel-evszazada-nem-latott-szuperhold-lesz-szentesten-az-egbolton</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/24/cikksmall_telihold_Pixabay.jpg" /><br/>Közel két és fél évszázada nem látott szuperhold lesz szentestén az égbolton]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:53:40 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/24/cikksmall_telihold_Pixabay.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/24/cikksmall_telihold_Pixabay.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] „Isten nem csak a kivételes pillanatokban van jelen” – Karácsony titkáról Gegő István Julianus ferences testvérrel</title>
-      <link>https://maszol.ro/eletmod/Isten-nemcsak-a-kiveteles-pillanatokban-van-jelen-A-karacsony-titka-a-mindennapokban-is-velunk-maradhat</link>
-      <guid isPermaLink="true">https://maszol.ro/eletmod/Isten-nemcsak-a-kiveteles-pillanatokban-van-jelen-A-karacsony-titka-a-mindennapokban-is-velunk-maradhat</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/21/cikksmall_0000_143.jpg" /><br/>„Isten nem csak a kivételes pillanatokban van jelen” – Karácsony titkáról Gegő István Julianus ferences testvérrel]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:53:40 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/21/cikksmall_0000_143.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/21/cikksmall_0000_143.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Trump egyre erőteljesebben szembesül hatalmának korlátaival</title>
-      <link>https://maszol.ro/kulfold/Trump-egyre-eroteljesebben-szembesul-hatalmanak-korlataival</link>
-      <guid isPermaLink="true">https://maszol.ro/kulfold/Trump-egyre-eroteljesebben-szembesul-hatalmanak-korlataival</guid>
-      <description><![CDATA[<img src="https://maszol.ro/uploads/2026_December/24/trump_thewhitehouse_fboldal.jpg" /><br/>Trump egyre erőteljesebben szembesül hatalmának korlátaival]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:53:40 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/uploads/2026_December/24/trump_thewhitehouse_fboldal.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/uploads/2026_December/24/trump_thewhitehouse_fboldal.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Amikor a szavak is ajándékká válnak – Kétszer 10 szívhez szóló karácsonyi köszöntő</title>
-      <link>https://maszol.ro/eletmod/Amikor-a-szavak-is-ajandekka-valnak-Ketszer-10-szivhez-szolo-karacsonyi-koszonto</link>
-      <guid isPermaLink="true">https://maszol.ro/eletmod/Amikor-a-szavak-is-ajandekka-valnak-Ketszer-10-szivhez-szolo-karacsonyi-koszonto</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/23/cikk_karacsonyi_udvozlet.png" /><br/>Amikor a szavak is ajándékká válnak – Kétszer 10 szívhez szóló karácsonyi köszöntő]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:53:40 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/23/cikk_karacsonyi_udvozlet.png" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/23/cikk_karacsonyi_udvozlet.png" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Nicușor Dan állást foglalt Románia és Moldova egyesülésével kapcsolatban</title>
-      <link>https://maszol.ro/belfold/Nicusor-Dan-allast-foglalt-Romania-es-Moldova-egyesulesevel-kapcsolatban</link>
-      <guid isPermaLink="true">https://maszol.ro/belfold/Nicusor-Dan-allast-foglalt-Romania-es-Moldova-egyesulesevel-kapcsolatban</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/24/cikk_dan_facebook_Nicusor_Dan.jpg" /><br/>Nicușor Dan állást foglalt Románia és Moldova egyesülésével kapcsolatban]]></description>
-      <pubDate>Thu, 24 Dec 2026 09:53:40 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/24/cikk_dan_facebook_Nicusor_Dan.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/24/cikk_dan_facebook_Nicusor_Dan.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
