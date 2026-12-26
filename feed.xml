@@ -5,9 +5,64 @@
     <link>https://e3pro3.github.io/nap/feed.xml</link>
     <description>Automatically updated RSS feed</description>
     <language>hu</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:24:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:26:50 +0000</lastBuildDate>
     <generator>NAP RSS Generator v1.0</generator>
     <atom:link href="https://e3pro3.github.io/nap/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Hargita Népe] Sport röviden (12. 21.)</title>
+      <link>https://hargitanepe.ro/sport-roviden-12-21</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/sport-roviden-12-21</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1781778310_0_sport.jpg" /><br/>Sport röviden (12. 21.)]]></description>
+      <pubDate>Sat, 26 Dec 2026 21:26:50 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1781778310_0_sport.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1781778310_0_sport.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Hargita Népe] Az elhunyt labdarúgókra emlékeznek</title>
+      <link>https://hargitanepe.ro/palyan-az-oregfiuk</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/palyan-az-oregfiuk</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1797846548_0_oregfiuk_emlekmeccs_1220_SZCS.jpg" /><br/>Az elhunyt labdarúgókra emlékeznek]]></description>
+      <pubDate>Sat, 26 Dec 2026 21:26:50 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1797846548_0_oregfiuk_emlekmeccs_1220_SZCS.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1797846548_0_oregfiuk_emlekmeccs_1220_SZCS.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Hargita Népe] Rendezetlen viszonyok a sportág hazai irányításában</title>
+      <link>https://hargitanepe.ro/teqballhaboru</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/teqballhaboru</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1797851018_0_1220_sportcimlapra.jpg" /><br/>Rendezetlen viszonyok a sportág hazai irányításában]]></description>
+      <pubDate>Sat, 26 Dec 2026 21:26:50 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1797851018_0_1220_sportcimlapra.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1797851018_0_1220_sportcimlapra.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Otthonából raboltak el egy 13 éves kislányt</title>
+      <link>https://maszol.ro/belfold/Otthonabol-raboltak-el-egy-13-eves-kislanyt</link>
+      <guid isPermaLink="true">https://maszol.ro/belfold/Otthonabol-raboltak-el-egy-13-eves-kislanyt</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/26/cikk_rendorseg_szirena_politie_sajat_grok_.jpg" /><br/>Otthonából raboltak el egy 13 éves kislányt]]></description>
+      <pubDate>Sat, 26 Dec 2026 21:26:49 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/26/cikk_rendorseg_szirena_politie_sajat_grok_.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/26/cikk_rendorseg_szirena_politie_sajat_grok_.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Maszol: 10+1 magával ragadó sztori 2026-ból</title>
+      <link>https://maszol.ro/eletmod/Maszol-101-magaval-ragado-sztori-2026-bol</link>
+      <guid isPermaLink="true">https://maszol.ro/eletmod/Maszol-101-magaval-ragado-sztori-2026-bol</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/cikk_magaval_ragado_sztorik.png" /><br/>Az elmúlt évben olyan embereket mutattunk be, akik valamiben kilógnak a sorból, mernek nagyot álmodni, különleges utakat járnak be, vagy egyszerűen csak van egy olyan történetük, amelyet érdemes világgá kürtölni.]]></description>
+      <pubDate>Sat, 26 Dec 2026 21:26:49 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/cikk_magaval_ragado_sztorik.png" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/cikk_magaval_ragado_sztorik.png" type="image/png" length="0"/>
+    </item>
     <item>
       <title>[Hargita Népe] Kedvezett az időjárás a betakarítási munkálatoknak</title>
       <link>https://hargitanepe.ro/jo-termes-nehez-ertekesites-2026-11-24</link>
@@ -392,61 +447,6 @@
       <author>Hargita Népe</author>
       <media:content url="https://hargitanepe.ro/images/data/423x222/1798026801_1_karacsonyi_miniinterju_toth_peter_USA2_web.jpg" medium="image"/>
       <enclosure url="https://hargitanepe.ro/images/data/423x222/1798026801_1_karacsonyi_miniinterju_toth_peter_USA2_web.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Adorjáni Dezső Zoltán, a Romániai Evangélikus-Lutheránus Egyház püspök pásztorlevele</title>
-      <link>https://hargitanepe.ro/adorjani-dezso-zoltan-a-romaniai-evangelikus-lutheranus-egyhaz-puspok-pasztorlevele-2026-12-23</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/adorjani-dezso-zoltan-a-romaniai-evangelikus-lutheranus-egyhaz-puspok-pasztorlevele-2026-12-23</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798027370_0_05__DSF8028_cm.jpg" /><br/>Adorjáni Dezső Zoltán, a Romániai Evangélikus-Lutheránus Egyház püspök pásztorlevele]]></description>
-      <pubDate>Fri, 25 Dec 2026 18:23:27 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1798027370_0_05__DSF8028_cm.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798027370_0_05__DSF8028_cm.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Franciaország</title>
-      <link>https://hargitanepe.ro/franciaorszag</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/franciaorszag</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798027692_0_Franciaorszag_Nagy_Sandor_web.jpg" /><br/>Franciaország]]></description>
-      <pubDate>Fri, 25 Dec 2026 18:23:27 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1798027692_0_Franciaorszag_Nagy_Sandor_web.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798027692_0_Franciaorszag_Nagy_Sandor_web.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Ausztrália</title>
-      <link>https://hargitanepe.ro/ausztralia-2026-12-24</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/ausztralia-2026-12-24</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798028544_0_gyergyo_karacsonyiinterju_bszszcopy.jpg" /><br/>Ausztrália]]></description>
-      <pubDate>Fri, 25 Dec 2026 18:23:27 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1798028544_0_gyergyo_karacsonyiinterju_bszszcopy.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798028544_0_gyergyo_karacsonyiinterju_bszszcopy.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Tamás József ny. segédpüspök pásztorlevele</title>
-      <link>https://hargitanepe.ro/tamas-jozsef-ny-segedpuspok-pasztorlevele-2026-12-23</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/tamas-jozsef-ny-segedpuspok-pasztorlevele-2026-12-23</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1723190269_1709889316_tamas" /><br/>Tamás József ny. segédpüspök pásztorlevele]]></description>
-      <pubDate>Fri, 25 Dec 2026 18:23:27 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1723190269_1709889316_tamas" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1723190269_1709889316_tamas" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] TALPALÁVALÓ</title>
-      <link>https://hargitanepe.ro/hirek/hargita-kalendarium/todor-eszter-a-zene-kepes-gyogyitani-oldani-emelni-2026-12-02</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/hirek/hargita-kalendarium/todor-eszter-a-zene-kepes-gyogyitani-oldani-emelni-2026-12-02</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1796209586_0_todoreszter.jpg" /><br/>TALPALÁVALÓ]]></description>
-      <pubDate>Fri, 25 Dec 2026 18:23:27 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1796209586_0_todoreszter.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1796209586_0_todoreszter.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
