@@ -5,9 +5,75 @@
     <link>https://e3pro3.github.io/nap/feed.xml</link>
     <description>Automatically updated RSS feed</description>
     <language>hu</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:56:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:28:25 +0000</lastBuildDate>
     <generator>NAP RSS Generator v1.0</generator>
     <atom:link href="https://e3pro3.github.io/nap/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Hargita Népe] Vietnám</title>
+      <link>https://hargitanepe.ro/vietnam</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/vietnam</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798014169_9_25802.jpg" /><br/>Vietnám]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:28:25 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1798014169_9_25802.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798014169_9_25802.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Hargita Népe] Kovács István, a Magyar Unitárius Egyház püspök pásztorlevele</title>
+      <link>https://hargitanepe.ro/kovacs-istvan-a-magyar-unitarius-egyhaz-puspoke</link>
+      <guid isPermaLink="true">https://hargitanepe.ro/kovacs-istvan-a-magyar-unitarius-egyhaz-puspoke</guid>
+      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798099100_0_05_Karacsony_2_cm.jpg" /><br/>Kovács István, a Magyar Unitárius Egyház püspök pásztorlevele]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:28:25 +0000</pubDate>
+      <category>Hargita Népe</category>
+      <author>Hargita Népe</author>
+      <media:content url="https://hargitanepe.ro/images/data/423x222/1798099100_0_05_Karacsony_2_cm.jpg" medium="image"/>
+      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798099100_0_05_Karacsony_2_cm.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Földrengéshullám Romániában</title>
+      <link>https://maszol.ro/belfold/Foldrengeshullam-Romaniaban</link>
+      <guid isPermaLink="true">https://maszol.ro/belfold/Foldrengeshullam-Romaniaban</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/26/cikk_AdobeStock_foldrenges_(2).jpg" /><br/>Földrengéshullám Romániában]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:28:24 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/26/cikk_AdobeStock_foldrenges_(2).jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/26/cikk_AdobeStock_foldrenges_(2).jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Mozgalmas napjuk volt a hegyimentőknek</title>
+      <link>https://maszol.ro/belfold/Mozgalmas-napjuk-volt-a-hegyimentoknek</link>
+      <guid isPermaLink="true">https://maszol.ro/belfold/Mozgalmas-napjuk-volt-a-hegyimentoknek</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/26/cikk_salvamont_tel_fb.jpg" /><br/>Mozgalmas napjuk volt a hegyimentőknek]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:28:24 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/26/cikk_salvamont_tel_fb.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/26/cikk_salvamont_tel_fb.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk</title>
+      <link>https://maszol.ro/videok/Palinka-a-hideg-ellen-jo-tarsasag-a-munka-melle-Szekelyfoldi-disznovagason-jartunk</link>
+      <guid isPermaLink="true">https://maszol.ro/videok/Palinka-a-hideg-ellen-jo-tarsasag-a-munka-melle-Szekelyfoldi-disznovagason-jartunk</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/22/video_29.png" /><br/>Pálinka a hideg ellen, jó társaság a munka mellé – Székelyföldi disznóvágáson jártunk]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:28:24 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/22/video_29.png" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/22/video_29.png" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Újrakezdődött a bombázás Ukrajnában</title>
+      <link>https://maszol.ro/kulfold/Ujrakezdodott-a-bombazas-Ukrajnaban</link>
+      <guid isPermaLink="true">https://maszol.ro/kulfold/Ujrakezdodott-a-bombazas-Ukrajnaban</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/26/cikksmall_HZm7GR2X0AArmW9.jpg" /><br/>Újrakezdődött a bombázás Ukrajnában]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:28:24 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/26/cikksmall_HZm7GR2X0AArmW9.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/26/cikksmall_HZm7GR2X0AArmW9.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>[Hargita Népe] Követendő példák Kiskedében</title>
       <link>https://hargitanepe.ro/ahol-a-haz-a-kert-es-az-ember-osszetartozik</link>
@@ -381,72 +447,6 @@
       <author>Maszol</author>
       <media:content url="https://maszol.ro/resized/2026_December/02/video_kavezas_honlap_(7).png" medium="image"/>
       <enclosure url="https://maszol.ro/resized/2026_December/02/video_kavezas_honlap_(7).png" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Tragédia: két autó ütközött össze, mindkét sofőr a helyszínen meghalt</title>
-      <link>https://maszol.ro/belfold/Tragedia-ket-auto-utkozott-ossze-mindket-sofor-a-helyszinen-meghalt</link>
-      <guid isPermaLink="true">https://maszol.ro/belfold/Tragedia-ket-auto-utkozott-ossze-mindket-sofor-a-helyszinen-meghalt</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/19/cikksmall_ODAmaD00NDAmaGFzaD0zMWZmZTBkZjdiZTczN2U3MDJmODA2ZmNlNTkzYWY0Yw==-thumb.jpg" /><br/>Tragédia: két autó ütközött össze, mindkét sofőr a helyszínen meghalt]]></description>
-      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/19/cikksmall_ODAmaD00NDAmaGFzaD0zMWZmZTBkZjdiZTczN2U3MDJmODA2ZmNlNTkzYWY0Yw==-thumb.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/19/cikksmall_ODAmaD00NDAmaGFzaD0zMWZmZTBkZjdiZTczN2U3MDJmODA2ZmNlNTkzYWY0Yw==-thumb.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Magyar gyerek is közreműködött a szentesti pápai misén</title>
-      <link>https://maszol.ro/kulfold/Magyar-gyerek-is-kozremukodott-a-szentesti-papai-misen</link>
-      <guid isPermaLink="true">https://maszol.ro/kulfold/Magyar-gyerek-is-kozremukodott-a-szentesti-papai-misen</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/25/cikksmall_papa_Facbook_EWTN_Vatican.jpg" /><br/>Magyar gyerek is közreműködött a szentesti pápai misén]]></description>
-      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/25/cikksmall_papa_Facbook_EWTN_Vatican.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/25/cikksmall_papa_Facbook_EWTN_Vatican.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Üdvözölte az orosz-ukrán tűzszünetet az Európai Tanács, az Európai Bizottság és a NATO-főtitkár</title>
-      <link>https://maszol.ro/kulfold/Udvozolte-az-orosz-ukran-tuzszunetet-az-Europai-Tanacs-az-Europai-Bizottsag-es-a-NATO-fotitkar</link>
-      <guid isPermaLink="true">https://maszol.ro/kulfold/Udvozolte-az-orosz-ukran-tuzszunetet-az-Europai-Tanacs-az-Europai-Bizottsag-es-a-NATO-fotitkar</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/25/cikksmall_Ukrajna_pexels.jpg" /><br/>Üdvözölte az orosz-ukrán tűzszünetet az Európai Tanács, az Európai Bizottság és a NATO-főtitkár]]></description>
-      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/25/cikksmall_Ukrajna_pexels.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/25/cikksmall_Ukrajna_pexels.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Újrakezdésre és reményre buzdított a latin pátriárka a betlehemi éjféli szentmisén.</title>
-      <link>https://maszol.ro/kulfold/Ujrakezdesre-es-remenyre-buzditott-a-latin-patriarka-a-betlehemi-ejfeli-szentmisen</link>
-      <guid isPermaLink="true">https://maszol.ro/kulfold/Ujrakezdesre-es-remenyre-buzditott-a-latin-patriarka-a-betlehemi-ejfeli-szentmisen</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/25/cikksmall_Pierbattista_Pizzaballa_Facebook_Vatican_News.jpg" /><br/>Újrakezdésre és reményre buzdított a latin pátriárka a betlehemi éjféli szentmisén.]]></description>
-      <pubDate>Fri, 25 Dec 2026 09:56:01 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/25/cikksmall_Pierbattista_Pizzaballa_Facebook_Vatican_News.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/25/cikksmall_Pierbattista_Pizzaballa_Facebook_Vatican_News.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Hargita Népe] Skócia</title>
-      <link>https://hargitanepe.ro/skocia</link>
-      <guid isPermaLink="true">https://hargitanepe.ro/skocia</guid>
-      <description><![CDATA[<img src="https://hargitanepe.ro/images/data/423x222/1798014168_3_23926.jpg" /><br/>Skócia]]></description>
-      <pubDate>Fri, 25 Dec 2026 01:06:04 +0000</pubDate>
-      <category>Hargita Népe</category>
-      <author>Hargita Népe</author>
-      <media:content url="https://hargitanepe.ro/images/data/423x222/1798014168_3_23926.jpg" medium="image"/>
-      <enclosure url="https://hargitanepe.ro/images/data/423x222/1798014168_3_23926.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Mi fér bele egy kávéba? Rácz Norbert unitárius lelkésszel beszélgettünk</title>
-      <link>https://maszol.ro/eletmod/Mi-fer-bele-egy-kaveba-Racz-Norbert-unitarius-lelkesszel-beszelgettunk</link>
-      <guid isPermaLink="true">https://maszol.ro/eletmod/Mi-fer-bele-egy-kaveba-Racz-Norbert-unitarius-lelkesszel-beszelgettunk</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2023December/08/cikksmall_szombatra.png" /><br/>Mi fér bele egy kávéba? Rácz Norbert unitárius lelkésszel beszélgettünk]]></description>
-      <pubDate>Fri, 25 Dec 2026 01:06:03 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2023December/08/cikksmall_szombatra.png" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2023December/08/cikksmall_szombatra.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
