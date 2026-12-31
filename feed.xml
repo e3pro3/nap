@@ -5,9 +5,42 @@
     <link>https://e3pro3.github.io/nap/feed.xml</link>
     <description>Automatically updated RSS feed</description>
     <language>hu</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:04:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:14:46 +0000</lastBuildDate>
     <generator>NAP RSS Generator v1.0</generator>
     <atom:link href="https://e3pro3.github.io/nap/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Maszol] Erdély legjei: betlehem a Csíksomlyói Kegyhelyen</title>
+      <link>https://maszol.ro/videok/Erdely-legjei-betlehem-a-Csiksomlyoi-Kegyhelyen</link>
+      <guid isPermaLink="true">https://maszol.ro/videok/Erdely-legjei-betlehem-a-Csiksomlyoi-Kegyhelyen</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2022December/24/videosmall_bethlehem.jpg" /><br/>Erdély legjei: betlehem a Csíksomlyói Kegyhelyen]]></description>
+      <pubDate>Thu, 31 Dec 2026 05:14:45 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2022December/24/videosmall_bethlehem.jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2022December/24/videosmall_bethlehem.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Lélekpercek Farkas Levente Andrással</title>
+      <link>https://maszol.ro/videok/Lelekpercek-Farkas-Levente-Andrassal</link>
+      <guid isPermaLink="true">https://maszol.ro/videok/Lelekpercek-Farkas-Levente-Andrassal</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/23/videosmall_lelekpercek_zold_(1).jpg" /><br/>Lélekpercek Farkas Levente Andrással]]></description>
+      <pubDate>Thu, 31 Dec 2026 05:14:45 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2026_December/23/videosmall_lelekpercek_zold_(1).jpg" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2026_December/23/videosmall_lelekpercek_zold_(1).jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>[Maszol] Erdély legjei: betlehem a Csíksomlyói Kegyhelyen</title>
+      <link>https://maszol.ro/eletmod/Erdely-legjei-betlehem-a-Csiksomlyoi-Kegyhelyen</link>
+      <guid isPermaLink="true">https://maszol.ro/eletmod/Erdely-legjei-betlehem-a-Csiksomlyoi-Kegyhelyen</guid>
+      <description><![CDATA[<img src="https://maszol.ro/resized/2022December/23/cikksmall_betlehem3.png" /><br/>Erdély legjei: betlehem a Csíksomlyói Kegyhelyen]]></description>
+      <pubDate>Thu, 31 Dec 2026 05:14:45 +0000</pubDate>
+      <category>Maszol</category>
+      <author>Maszol</author>
+      <media:content url="https://maszol.ro/resized/2022December/23/cikksmall_betlehem3.png" medium="image"/>
+      <enclosure url="https://maszol.ro/resized/2022December/23/cikksmall_betlehem3.png" type="image/png" length="0"/>
+    </item>
     <item>
       <title>[Hargita Népe] Összeomlás fenyegeti az égei református templomot</title>
       <link>https://hargitanepe.ro/surgos-segitseget-ker-az-egyhazkozseg</link>
@@ -414,39 +447,6 @@
       <author>Maszol</author>
       <media:content url="https://maszol.ro/resized/2026_December/30/cikk_tusnad_wellness_fb1.jpg" medium="image"/>
       <enclosure url="https://maszol.ro/resized/2026_December/30/cikk_tusnad_wellness_fb1.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Kraszna II-es csapata nyerte a XXIV. Fociszilvesztert Szilágynagyfaluban</title>
-      <link>https://maszol.ro/sport/Kraszna-II-es-csapata-nyerte-a-XXIV-Fociszilvesztert-Szilagynagyfaluban</link>
-      <guid isPermaLink="true">https://maszol.ro/sport/Kraszna-II-es-csapata-nyerte-a-XXIV-Fociszilvesztert-Szilagynagyfaluban</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/30/cikksmall_kraszna_csapata+.jpg" /><br/>Kraszna II-es csapata nyerte a XXIV. Fociszilvesztert Szilágynagyfaluban]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:44:36 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/30/cikksmall_kraszna_csapata+.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/30/cikksmall_kraszna_csapata+.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Akár 10 ezer MW teljesítménnyel nőhet az évtized végéig a hazai napelemállomány</title>
-      <link>https://maszol.ro/gazdasag/Akar-10-ezer-MW-teljesitmennyel-nohet-az-evtized-vegeig-a-hazai-napelemallomany</link>
-      <guid isPermaLink="true">https://maszol.ro/gazdasag/Akar-10-ezer-MW-teljesitmennyel-nohet-az-evtized-vegeig-a-hazai-napelemallomany</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/30/cikksmall_napelem-facebook-electrica.jpg" /><br/>Akár 10 ezer MW teljesítménnyel nőhet az évtized végéig a hazai napelemállomány]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:44:36 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/30/cikksmall_napelem-facebook-electrica.jpg" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/30/cikksmall_napelem-facebook-electrica.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>[Maszol] Hamis fülbevalókkal csapták be a 71 éves erdélyi nőt</title>
-      <link>https://maszol.ro/belfold/Hamis-fulbevalokkal-csaptak-be-a-71-eves-erdelyi-not</link>
-      <guid isPermaLink="true">https://maszol.ro/belfold/Hamis-fulbevalokkal-csaptak-be-a-71-eves-erdelyi-not</guid>
-      <description><![CDATA[<img src="https://maszol.ro/resized/2026_December/30/cikksmall_rendorseg_politie_szirena_chatgpt_sajat_.png" /><br/>Hamis fülbevalókkal csapták be a 71 éves erdélyi nőt]]></description>
-      <pubDate>Wed, 30 Dec 2026 13:44:36 +0000</pubDate>
-      <category>Maszol</category>
-      <author>Maszol</author>
-      <media:content url="https://maszol.ro/resized/2026_December/30/cikksmall_rendorseg_politie_szirena_chatgpt_sajat_.png" medium="image"/>
-      <enclosure url="https://maszol.ro/resized/2026_December/30/cikksmall_rendorseg_politie_szirena_chatgpt_sajat_.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
