@@ -1,5 +1,113 @@
 [
   {
+    "title": "[Hargita Népe] Fărăszkóp",
+    "link": "https://hargitanepe.ro/faraszkop-2026-12-30",
+    "description": "Fărăszkóp",
+    "image": "https://hargitanepe.ro/images/data/423x222/1673606703_bak.jpg",
+    "published": "2027-01-01T14:36:02.316656+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Hétköznapi filozófia",
+    "link": "https://hargitanepe.ro/hetkoznapi-filozofia-2026-12-30",
+    "description": "Hétköznapi filozófia",
+    "image": "https://hargitanepe.ro/images/data/423x222/1747219784_bloff_webre.jpg",
+    "published": "2027-01-01T14:36:02.316620+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Székely Konyha és Kert",
+    "link": "https://hargitanepe.ro/belszin-wokban",
+    "description": "Székely Konyha és Kert",
+    "image": "https://hargitanepe.ro/images/data/423x222/1798616509_0_NIK_8517.jpg",
+    "published": "2027-01-01T14:36:02.316583+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Heti Damó",
+    "link": "https://hargitanepe.ro/2026-12-30-heti-damo-2026-12-30",
+    "description": "Heti Damó",
+    "image": "https://hargitanepe.ro/images/data/423x222/1798618186_0_damo.jpg",
+    "published": "2027-01-01T14:36:02.316546+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] BÚÉK 2027",
+    "link": "https://hargitanepe.ro/buek-2027",
+    "description": "BÚÉK 2027",
+    "image": "https://hargitanepe.ro/images/data/423x222/1798618349_0_koncz.jpg",
+    "published": "2027-01-01T14:36:02.316509+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Székely Konyha és Kert",
+    "link": "https://hargitanepe.ro/citrusos-garnelaraksalata",
+    "description": "Székely Konyha és Kert",
+    "image": "https://hargitanepe.ro/images/data/423x222/1798618725_0_post_905975302.jpg",
+    "published": "2027-01-01T14:36:02.316468+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Elhunyt Biró Gábor festőművész",
+    "link": "https://hargitanepe.ro/elhunyt-biro-gabor-festomuvesz",
+    "description": "Elhunyt Biró Gábor festőművész",
+    "image": "https://hargitanepe.ro/images/data/423x222/1798712070_0_Biró",
+    "published": "2027-01-01T14:36:02.316433+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Könnyed és változatos",
+    "link": "https://hargitanepe.ro/hirek/kiemelt/turmixotletek-ha-felfrissulnenk-az-unnepi-lakomak-utan",
+    "description": "Könnyed és változatos",
+    "image": "https://hargitanepe.ro/images/data/423x222/1798538757_0_13_magazin_fent_turmix_magnific1_dec_29.jpg",
+    "published": "2027-01-01T14:36:02.316271+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] TERASZKERTÉSZ",
+    "link": "https://hargitanepe.ro/hirek/hargita-kalendarium/lestyan-levisticum-officinale-2026-12-02",
+    "description": "TERASZKERTÉSZ",
+    "image": "https://hargitanepe.ro/images/data/423x222/1796213973_0_lestyan.jpg",
+    "published": "2027-01-01T14:36:02.316234+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] TALPALÁVALÓ",
+    "link": "https://hargitanepe.ro/hirek/hargita-kalendarium/kedves-botond-merjen-mindenki-futyoreszni-enekelni-dudoraszni-2026-12-02",
+    "description": "TALPALÁVALÓ",
+    "image": "https://hargitanepe.ro/images/data/423x222/1796205943_0_kedvesbotond.jpg",
+    "published": "2027-01-01T14:36:02.316172+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Az év első bevetése",
+    "link": "https://hargitanepe.ro/hirek/gyergyoszek/eltunt-szemelyt-kerestek-szilveszter-ejszakajan-a-borszeki-hegyimentok",
+    "description": "Az év első bevetése",
+    "image": "https://hargitanepe.ro/images/data/423x222/1798800857_0_hegyimento.jpg",
+    "published": "2027-01-01T14:36:02.316105+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
+    "title": "[Hargita Népe] Személyiségünk a hétköznapi döntéseinkben formálódik",
+    "link": "https://hargitanepe.ro/hirek/kiemelt/uj-ev-regi-beidegzodesek",
+    "description": "Személyiségünk a hétköznapi döntéseinkben formálódik",
+    "image": "https://hargitanepe.ro/images/data/1200x630/1798539044_0_13_magazin_szemelyiseg_magnific1_dec_29.jpg",
+    "published": "2027-01-01T14:36:02.316043+00:00",
+    "author": "Hargita Népe",
+    "category": "Hargita Népe"
+  },
+  {
     "title": "[Hargita Népe] Kedvezett az időjárás a betakarítási munkálatoknak",
     "link": "https://hargitanepe.ro/jo-termes-nehez-ertekesites-2026-11-24",
     "description": "Kedvezett az időjárás a betakarítási munkálatoknak",
@@ -824,87 +932,6 @@
     "description": "Sokan az egészségtudatos táplálkozást konyhában töltött hosszú órákkal, bonyolult receptekkel, sok előkészülettel és különleges alapanyagokkal társítják. A valóság azonban korántsem ennyire komplikált: számos egészséges, tápanyagokban gazdag étel elkészíthető akár néhány perc alatt, anélkül, hogy kompromisszumot kellene kötnünk az étkezés egészségünkre gyakorolt hatását illetően.",
     "image": "https://hargitanepe.ro/images/data/1200x630/1798103704_0_post_73437239.jpg",
     "published": "2026-12-27T19:27:08.643051+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Egy régi kályha megmentett darabja a csíkbánkfalvi Malomházban",
-    "link": "https://hargitanepe.ro/csempebe-zart-mult",
-    "description": "Egy régi kályha megmentett darabja a csíkbánkfalvi Malomházban",
-    "image": "https://hargitanepe.ro/images/data/423x222/1791451438_2_cserepkalyha_malomhaz_tarlo_lfcs-3-_web.jpg",
-    "published": "2026-12-27T12:44:35.818336+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Beszélgetés Albert-Homonnai Márton építésszel",
-    "link": "https://hargitanepe.ro/a-helyreallitasnak-egy-titka-van-jol-kell-csinalni",
-    "description": "Beszélgetés Albert-Homonnai Márton építésszel",
-    "image": "https://hargitanepe.ro/images/data/423x222/1791450013_0_adorjankuriaregi_web.jpg",
-    "published": "2026-12-27T12:44:35.818292+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Lőrincz Barna és Dénes Péter: A tradíció és a kortárs építészet kiegészíti egymást",
-    "link": "https://hargitanepe.ro/hagyomany-es-korszeruseg-parbeszede-a-zetevaraljai-kulturcsurben",
-    "description": "Lőrincz Barna és Dénes Péter: A tradíció és a kortárs építészet kiegészíti egymást",
-    "image": "https://hargitanepe.ro/images/data/423x222/1792500517_0_cimlapra_web.jpg",
-    "published": "2026-12-27T12:44:35.818241+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Horthy Miklós székelykapui – IV. rész",
-    "link": "https://hargitanepe.ro/szekelykapu-allitas-horthy-miklos-kormanyzo-kenderesi-birtokan-2026-11-17",
-    "description": "Horthy Miklós székelykapui – IV. rész",
-    "image": "https://hargitanepe.ro/images/data/423x222/1794919919_0_kep21_web.jpg",
-    "published": "2026-12-27T12:44:35.818139+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Hologram, rekonstruált beszédek és történelmi időutazás",
-    "link": "https://hargitanepe.ro/hologram-rekonstrualt-beszedek-es-tortenelmi-idoutazas-2026-12-15",
-    "description": "A történelem egészen más arcát mutatja, amikor nem csupán olvasunk róla, hanem megpróbáljuk elképzelni, milyen lehetett ott állni, ahol egykor tízezrek gyűltek össze. Milyen hangulat tölthette be a teret, miről beszélhettek az emberek, és milyen döntések születtek egy sorsfordító időszakban? Agyagfalván, az 1848-as székely nemzetgyűlés emlékházában a múlt megismerése különleges élménnyé válik. A nemrég megújult kiállítás nemcsak tárgyakat és dokumentumokat mutat be, hanem arra is törekszik, hogy a látogatót elhelyezze abban a történelmi korszakban, amelynek eseményei máig meghatározók a székelység emlékezetében.",
-    "image": "https://hargitanepe.ro/images/data/1200x630/1797323627_0_agyagfalva.jpeg",
-    "published": "2026-12-27T12:44:35.818091+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Olcsó tej, drága termelés",
-    "link": "https://hargitanepe.ro/nehez-evet-zarnak-a-tejtermelok",
-    "description": "Olcsó tej, drága termelés",
-    "image": "https://hargitanepe.ro/images/data/423x222/1797940546_0__04_teheneszet_agrar_lfcs-4-.jpg",
-    "published": "2026-12-27T12:44:35.817903+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Kolumbán Vilmos József, az Erdélyi Református Egyházkerület püspök pásztorlevele",
-    "link": "https://hargitanepe.ro/kolumban-vilmos-jozsef-az-erdelyi-reformatus-egyhazkerulet-puspok-pasztorlevele",
-    "description": "Kolumbán Vilmos József, az Erdélyi Református Egyházkerület püspök pásztorlevele",
-    "image": "https://hargitanepe.ro/images/data/423x222/1798099100_1_05_Karacsony_3_cm.jpg",
-    "published": "2026-12-27T12:44:35.817477+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] AZ ÉLSPORTON TÚL",
-    "link": "https://hargitanepe.ro/hirek/hargita-kalendarium/beszelgetes-tofalvi-eva-egykori-biatlonossal-a-csend-nem-egyenlo-a-leallassal-2026-12-02",
-    "description": "AZ ÉLSPORTON TÚL",
-    "image": "https://hargitanepe.ro/images/data/423x222/1796202065_0_415165.jpg",
-    "published": "2026-12-27T12:44:35.817200+00:00",
-    "author": "Hargita Népe",
-    "category": "Hargita Népe"
-  },
-  {
-    "title": "[Hargita Népe] Olcsó tej, drága termelés",
-    "link": "https://hargitanepe.ro/hirek/kiemelt/nehez-evet-zarnak-a-tejtermelok",
-    "description": "A hazai tejtermelő gazdákat a felvásárlási árak zuhanása és a termelési költségek emelkedése komoly nehézségek elé állította idén. A nyugat-európai tejtöbblet ömlött a romániai piacra, miközben az üzemanyag, az energia és a takarmány előállítása egyre többe került. Az év végére valamelyest javult a helyzet, és az ágazat szereplői már biztató jeleket is látnak, de tény, hogy a tejtermelők továbbra is igen kiszolgáltatottak a piaci folyamatoknak.",
-    "image": "https://hargitanepe.ro/images/data/1200x630/1797940546_0__04_teheneszet_agrar_lfcs-4-.jpg",
-    "published": "2026-12-27T12:44:35.817091+00:00",
     "author": "Hargita Népe",
     "category": "Hargita Népe"
   }
